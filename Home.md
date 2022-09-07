@@ -2,7 +2,7 @@
 
 Welcome to the onnx-mlir wiki!
 
-We preserve here our informal meeting agenda and notes. Everyone is welcome to join in, on Tuesdays from 8 to 9 pm EST. 
+We preserve [here](https://github.com/onnx/onnx-mlir/wiki/Informal-meeting-agenda-and-notes) our informal meeting agenda and notes. Everyone is welcome to join in, on Tuesdays from 8 to 9 pm EST. 
 Join by [WebEx](https://ibm.webex.com/meet/alexe). 
 Feel free to contact alexe@us.ibm.com to get a 10-20 min time slot on the agenda if you want time for a more formal discussion.
 
