@@ -1,30 +1,28 @@
 ## September 20th 2022
 
-### Agenda:
+**Agenda:**
 * Benedikt Mandelkow requested some time to present his use case
 
-### Present: 
+**Present:**
 
-### Notes:
+**Notes:**
 
 ## September 13rd 2022
 
-### Agenda:
+**Agenda:**
 
-### Present: 
+**Present:**
 
-### Notes:
+**Notes:**
 
 ## September 6th 2022
 
-### Agenda: 
+**Agenda:**
 * request for proposals, older PRs
-* freeform discussion
 
-### Present: 
-Alexandre, Gong, Philip, Tian, Tong, Tung
+**Present:** Alexandre, Gong, Philip, Tian, Tong, Tung
 
-### Notes:
+**Notes:**
 * Will request folks from Torch to present their request for onnx-mlir integration, should spend some time learning more about their projects.
 * Discussion: how to handle constant propagation.
   * Philip: Could use ONNX Runtime to compute values.
