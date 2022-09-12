@@ -1,3 +1,9 @@
+## Meeting info
+
+Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); agenda and notes are below.
+
+***
+
 ## September 20th 2022
 
 **Agenda:**
