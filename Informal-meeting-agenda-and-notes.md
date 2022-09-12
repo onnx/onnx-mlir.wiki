@@ -10,6 +10,7 @@
 ## September 13rd 2022
 
 **Agenda:**
+* discussion on ONNX and Torch.
 
 **Present:**
 
