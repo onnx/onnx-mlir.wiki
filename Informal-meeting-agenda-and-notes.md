@@ -16,7 +16,7 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 ## September 13rd 2022
 
 **Agenda:**
-* discussion on ONNX and Torch.
+* discussion on ONNX and Torch. RFC is here [#1639](https://github.com/onnx/onnx-mlir/issues/1639).
 
 **Present:**
 
