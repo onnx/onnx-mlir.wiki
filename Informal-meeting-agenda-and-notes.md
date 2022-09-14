@@ -32,6 +32,7 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 * Steps for reaching a decision: 
   * We will reach out to contributors of MHLO and TOSSA to get their feedback, if any, on this proposal and reconvene at a later time for final decision. I believe that the overall feedback of folks in attendance was generally positive.
   * Requested the presentation to be added to the original issue for folks to consult.
+  * Please continue posting questions/comments in the original issue for any questions/comments you may have.
 
 ## September 6th 2022
 
