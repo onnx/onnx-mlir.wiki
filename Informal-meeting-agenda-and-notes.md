@@ -7,7 +7,7 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 ## September 20th 2022
 
 **Agenda:**
-* Benedikt Mandelkow requested some time to present his use case
+* Benedikt Mandelkow requested some time to present his use case. Issue [1668](https://github.com/onnx/onnx-mlir/issues/1668) include the presentation that he will use.
 
 **Present:** 
 
