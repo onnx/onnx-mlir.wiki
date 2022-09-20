@@ -1,17 +1,23 @@
-## Meeting info
+# Meeting info
 
 Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); agenda and notes are below.
 
 ***
+
+# Future meeting (Agenda)
+
+## September 27th 2022
+
+**Agenda:**
+* Philip Lassen requested some times to present thoughts to upstream Groom's change. [Issue](https://github.com/onnx/onnx-mlir/issues/1703)
 
 ## September 20th 2022
 
 **Agenda:**
 * Benedikt Mandelkow requested some time to present his use case. Issue [1668](https://github.com/onnx/onnx-mlir/issues/1668) include the presentation that he will use.
 
-**Present:** 
-
-**Notes:**
+***
+# Past meeting (Notes)
 
 ## September 13rd 2022
 
