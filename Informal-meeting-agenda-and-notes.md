@@ -9,17 +9,21 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 ## September 27th 2022
 
 **Agenda:**
-* Philip Lassen requested some times to present thoughts to upstream Groom's change. [Issue](https://github.com/onnx/onnx-mlir/issues/1703)
+* Philip Lassen requested some times to present thoughts to upstream Groom's change. [Issue](https://github.com/onnx/onnx-mlir/issues/1703). May have been fully covered on Sept 20.
+
+***
+# Past meeting (Notes)
 
 ## September 20th 2022
 
 **Agenda:**
-* Benedikt Mandelkow requested some time to present his use case. Issue [1668](https://github.com/onnx/onnx-mlir/issues/1668) include the presentation that he will use.
+* Benedikt Mandelkow requested some time to present his use case. Issue [1668](https://github.com/onnx/onnx-mlir/issues/1668) include the presentation that he will use. Did not present, maybe reported to next time.
 
 **Present:** Alexandre, Arash, Chengji Yao, Chongsong Chen, Gong, Haruki I, Kevin, Kiyo, Li-Wen Chang, Philip, Soren Lassen, Tong, Tung. 
 
 **Notes:**
-* Philip: worked with onnx-mlir for more than a year, add a fork, diverged a bit, it would make sense to upstreaming
+* Philip: worked with onnx-mlir for more than a year, add a fork, diverged a bit, it would make sense to upstreaming.
+  * [Issue](https://github.com/onnx/onnx-mlir/issues/1703)
   * decomposition at the onnx level as opposed to the krnl which is tool
   * more granularity on what the decomposition for opset vs others onnx-to-onnx optimization
   * some onnx model does not have a topological sorting.
@@ -34,9 +38,6 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 * Tung: shape inference will be improved for mixed static/dynamic shapes. Basic technique is to decompose the shape into individual dimensions, being constant or dynamic values, and concatenate these individual dimensions before being used by shapes/
 * Alex: introducing new support for data layout into ONNX. Question by Philip: does it make sense to do it in ONNX or should it be in a lower dialect? Alex: not sure what is best, if there are many ops working on different layout, it might be a lot of overhead to replicate many ops for both dialects. Pass will be optional, so if not called, ONNX is guaranteed to only have traditional layouts. Philip to review PR, others are welcome to provide their opinions as well.
 * Bytedance folks: many PRs in flight, it will take a bit of time to use IndexExpr but not opposed on principle. 
-
-***
-# Past meeting (Notes)
 
 ## September 13rd 2022
 
