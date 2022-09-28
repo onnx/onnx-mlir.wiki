@@ -6,13 +6,25 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
+## Oct 4th 2022
+
+**Agenda:**
+
+***
+# Past meeting (Notes)
+
 ## September 27th 2022
 
 **Agenda:**
 * Philip Lassen requested some times to present thoughts to upstream Groom's change. [Issue](https://github.com/onnx/onnx-mlir/issues/1703). May have been fully covered on Sept 20.
+* Benedikt Mandelkow requested some time to present his use case. Issue [1668](https://github.com/onnx/onnx-mlir/issues/1668) include the presentation that he will use.
 
-***
-# Past meeting (Notes)
+**Present:** Alexandre, Benedikt, Gong, Haruki, Kevin, Kiyo, Philip, Soren, Tian, Tong, Tung
+
+**Notes:**
+* Benedikt request for types, simplify language interface by using typed interface. Folks suggesting using JSON signatures to generate language interface calls. 
+* Benedikt request for output in languages that can be further compiled. Suggestion was to use/develop/integrate into MLIR infra as operations needing translation to high level languages mostly would use dialects "owned" by MLIR.
+* Team talked about their contributions and their next steps.
 
 ## September 20th 2022
 
