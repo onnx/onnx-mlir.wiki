@@ -13,9 +13,9 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 ## Oct 4th 2022
 
-** Present ** Tong, Gong, Kevin, Kiyo, Haruki, Tung, Alex, Philip, Soren, Tian.
+**Present:** Tong, Gong, Kevin, Kiyo, Haruki, Tung, Alex, Philip, Soren, Tian.
 
-** Discussion **
+**Discussion**
 
 * Tung: now we have 13 failures to 28. We need a notification, with an email when something change. Gong: there are new tests, so it might not be regressions. Gong: will add some history, it runs once per merge (into main). Tung: we have a list of unsupported and the new benchmarks may need to go in that list. 
 * Soren: Tung explained how to do constant without buffer using dense attributes, would it be welcome to do, but will give it a try.
