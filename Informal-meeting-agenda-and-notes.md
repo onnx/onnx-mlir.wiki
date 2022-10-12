@@ -11,6 +11,21 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 ***
 # Past meeting (Notes)
 
+## Oct 11th 
+
+**Present:** Tung, Gong, Tong, Kiyo, Philip, Soren, Kevin, Haruki, Alex
+
+**Discussion**
+
+* Soren: shape inference: tested a hybrid mode where shape inference is implemented as rule based, so that it may be integrated with canonicalization
+* Looking into adding constant propagation, but has to remove buffers. Initial idea is to have "dense element attributes" (is that right), and lower it after ONNX dialects are done.
+* Discussion about passes at op, function, or module level. TongL Use of nested pass manager does the recursion for us.
+* Soren: question about code gen from protobuf to onnx; instead of calls, what about doing the inlining? Soren: create an issue to describe this issue.
+* Tung still working on shape inference using IndexExpr, carry question mark as unique value to make.
+* Tong: new PR for lowering of concatenate. Current code is correct, but when lower to loop we lose some semantic. Try to reuse same symbol to enable more optimization (e.g. loop fusion).
+* Philip: upstreaming 7 or 11 have landed, the last 4, one has to do a lot of exporters so to accept a poorly formed graph. 3 changes for shape inferences (upsample, transpose,...). One controversial is to add some logic conv shape inference, 
+
+
 ## Oct 4th 2022
 
 **Present:** Tong, Gong, Kevin, Kiyo, Haruki, Tung, Alex, Philip, Soren, Tian.
