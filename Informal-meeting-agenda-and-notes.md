@@ -11,6 +11,21 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 ***
 # Past meeting (Notes)
 
+## Oct 18th
+
+**Present:** Tung, Gong, Tong, Kiyo, Philip, Soren, Kevin, Haruki, Alex, Brad
+
+**Discussion**
+
+* Alex: PR https://github.com/onnx/onnx-mlir/issues/1795 about building ONNX-MLIR without kernel and rt
+* Soren:
+  * Inlining: PR to inline, and it would be helpful because we don't really have shape inference across functions. By inlining, we get all of this.
+  * Hybrid analysis: Discussion about functions, loop, and scan.
+  * Constant propagation: Dense element attributes use blobs, and we can free them but no support to free them. It uses an interface Resource DenseElementAttribute it can then work more easily. It does not do anything new in term of  memory management. Soren added a resource pool, and at the end we can run through the all the nodes and find them and free them. Will be cleaner and more like MLIR. 
+  * The idea that Soren had to use them broadly between passes with a garbage collector, then it does automatically clean up. We then need to print them in the lit tests. Its printed using the shared element attribute, hide that it is different in the lit test print. Tung stated that they have a dialect for resource management, that they may use. Soren: that does not seems to do the job that we need. 
+  * Step 3: do lazy constant propagation, you could record the list of operations, do a tree of computation. That can do more to reduce memory. Right now, we could create a lot of intermediate results that need memory that is only freed at the end of the computation.Tung there is also a construct and fold, currently we don't support it in ONNX but it would be good.
+  * First step: replace buffer pool with dense attribute to be more MLIR, which should be a substitution of 
+
 ## Oct 11th 
 
 **Present:** Tung, Gong, Tong, Kiyo, Philip, Soren, Kevin, Haruki, Alex
