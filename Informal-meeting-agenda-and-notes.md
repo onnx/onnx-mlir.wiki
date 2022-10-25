@@ -6,7 +6,14 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
+## Oct 25th
+
 **Agenda:**
+* Discussion led by Microsoft on their teams goal for onnx-mlir.
+
+**Present:**
+
+**Discussion**
 
 ***
 # Past meeting (Notes)
