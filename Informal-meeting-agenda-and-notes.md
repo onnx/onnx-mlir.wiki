@@ -6,10 +6,10 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
-## Oct 25th
+## Nov 1st
 
 **Agenda:**
-* Discussion led by Microsoft on their teams goal for onnx-mlir.
+* Presentation on accelerator infrastructure and NNPA by Tung.
 
 **Present:**
 
@@ -17,6 +17,17 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 ***
 # Past meeting (Notes)
+
+## Oct 25th
+
+**Agenda:**
+* Discussion led by Microsoft on their teams goal for onnx-mlir.
+
+**Present:** Alex, Brad, Gong, Haruki, Ian, Kevin, Kiyo,Philip, Soren, Stella, Tian, Tong, Tung
+
+**Discussion**
+
+*Presentation on the desire of Microsoft to lower ONNX dialect to MLIR dialects such as Linalg (primary target) and Affine. Microsoft wants to use a common dialect for optimizations of models coming from multiple sources, including ONNX. Some discussion ensued about specific aspects, such as needs for supporting dynamic dimensions and maps needed for certain accelerators. Interest from IBM too to get to a more standard MLIR approach, requested info on how well Linalg performs for CPU targets, say for example on MatMul. Reception was very positive. Philip suggested that we possibly ask contributors to conversion passes (ONNX to xxx) to regularly report on their progress so that we can be aware of the progress of the respective projects.
 
 ## Oct 18th
 
