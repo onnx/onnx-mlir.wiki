@@ -6,24 +6,29 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
+***
+# Past meeting (Notes)
+
 ## Nov 1st
 
 **Agenda:**
 * Presentation on accelerator infrastructure and NNPA by Tung.
 
-**Present:**
+**Present:** Alex, Brad, Chengji, Haruki, Ian, Kiyo, Michael, Nathaniel, Philip, Soren, Stella, Tian, Tong, Tung, Yasushi
 
 **Discussion**
-
-***
-# Past meeting (Notes)
+* Tung presentation on Accelerator support for NNPA. 
+* Soren: new element attribute that is ready for review. Will test will also be shared with MLIR and use it as proof of concept.
+* Tung: created analysis of unknown dimensions
+* Philip: Can we move faster on supporting onnx 18; can we be pulling it the latest as it comes. Philip's goal; 18 has a lot of functions and it will be a pretty big change. Also changes 
+* Soren: issue open by Stella about model local function. Otherwise the current draft has some support for them, and we should have it backed up with tests. Some of the functions are currently caught as operations directly, such as greater-or-equal. 
 
 ## Oct 25th
 
 **Agenda:**
 * Discussion led by Microsoft on their teams goal for onnx-mlir.
 
-**Present:** Alex, Brad, Gong, Haruki, Ian, Kevin, Kiyo,Philip, Soren, Stella, Tian, Tong, Tung
+**Present:** Alex, Brad, Gong, Haruki, Ian, Kevin, Kiyo, Philip, Soren, Stella, Tian, Tong, Tung
 
 **Discussion**
 
