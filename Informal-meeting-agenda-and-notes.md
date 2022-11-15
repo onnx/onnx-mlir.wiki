@@ -6,6 +6,8 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
+Nov 15th
+
 ***
 # Past meeting (Notes)
 
