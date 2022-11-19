@@ -6,10 +6,21 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
-Nov 15th
+Nov 22nd: Canceled for Thanksgiving week.
 
 ***
 # Past meeting (Notes)
+
+Nov 15th
+
+**Present:** Alex, Stella, Brad, Gong, Haruki, Kiyo, Philip, Rama, Soren, Tian, Tong, Tunk, Yasushi
+
+**Discussion**
+* Rama discussed about the need for model local functions. There is currently some support in the frontend, Tong mentioned there is support for inlining also in MLIR.
+* Discussion ensued for type and shape inference. Types need to be determined in MLIR, a local function may be called at several sites with different types. There is some need for cloning depending on types and possibly shapes.
+* Philip indicated that a facility is needed to selectively inline, depending on the target.
+* Alex indicated that if inlining is done within MLIR (pending useful support), it might be easier to develop target-specific set of rules that can be applied. Agreed that support for customization for different target is needed.
+* Stella concluded that there is general agreement on supporting model local function and they will investigate ways to go forward. Stella/Alex: potentially starting to inline all functions and progressively backing off from that "safe" heuristic.
 
 ## Nov 1st
 
