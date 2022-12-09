@@ -6,12 +6,46 @@ Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); a
 
 # Future meeting (Agenda)
 
-Nov 22nd: Canceled for Thanksgiving week.
+Dec 13:
+
+* Stella presents their current assessment of ONNX to LinAlg transform
+* Alex presents the new scheme for Shape Helpers.
+
+Dec 20, Dec 26: Canceled
 
 ***
 # Past meeting (Notes)
 
-Nov 15th
+## Dec 6th:
+
+**Discussion**
+
+Follow up discussion about the constant proposal by Soren. Tung is happy about the follow up on constant folding. 
+Tung suggested that we can use the constant folding method to perform in the actual folding in the constant propagation phase; constant propagation is still needed for using associativity/commutativity properties of the ops.
+
+Tong reported on his ongoing experiment with ONNX to LinAlg, Gong reported on fixing the build and performing more tests before pushing new docker images, Tung presented his interface for symbolic analysis for determining identical runtime (aka question mark) values during shape inference. Alex reported on his progress to the upgrade of shape helper data structures
+
+**Present:** Alex, Gong, Haruki, Kiyo, Philip, Soren, Tian, Tong, Tunk, Yasushi
+
+**Discussion**
+
+## Nov 29th:
+
+**Present:** Alex, Gong, Haruki, Kiyo, Philip, Soren, Tian, Tong, Tunk, Yasushi
+
+**Discussion**
+
+Presentation by Soren of the new approach to constant. Reported significant reduction of memory usage (both peak and average) as well as significant speedup of the constant propagation optimization. Using the current interface for constants, Soren proposed to both have memory storage as well as accessor data structure, which may include strides/operations. For example, if an operation add "+1" to an existing constant X, instead of generating a new constant Y, the accessor data structure "save" the operation (+1) in its representation so that, when access via that accessor structure, the +1 operation will be performed on the fly. All constants are in a pool and there is a garbage collection method that removes constants that are not accessible, by scanning the module at the end of an optimization.
+
+A few questions were raised. First is how to print the data: one approach is to transform it back to the regular constants, another is to create a custom "assembly" format so that it may be printed/re-ingested using a custom method.
+
+Tung also asked about its interaction with constant folding. Soren will look into that for next week.
+
+## Nov 22nd: 
+
+Canceled for Thanksgiving.
+
+## Nov 15th
 
 **Present:** Alex, Stella, Brad, Gong, Haruki, Kiyo, Philip, Rama, Soren, Tian, Tong, Tunk, Yasushi
 
