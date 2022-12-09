@@ -41,6 +41,8 @@ A few questions were raised. First is how to print the data: one approach is to 
 
 Tung also asked about its interaction with constant folding. Soren will look into that for next week.
 
+[DisposableElementsAttr Presentation PDF link](/onnx/onnx-mlir/wiki/presentations/DisposableElementsAttr202212.pdf "DisposableElementsAttr Presentation PDF")
+
 ## Nov 22nd: 
 
 Canceled for Thanksgiving.
