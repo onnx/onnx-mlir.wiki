@@ -4,7 +4,7 @@ git clone git@github.com:onnx/onnx-mlir.wiki.git
 ```
 Add your presentation to the presentations folder by pushing a commit straight to the master branch.
 ```
-cd onnx-mlir.wiki.git
+cd onnx-mlir.wiki
 cp ~/automaticlowering-202301.pdf presentations
 git add presentations/automaticlowering-202301.pdf
 git commit -m “upload automatic lowering presentation”
