@@ -10,6 +10,7 @@ Dec 13:
 
 * Stella presents their current assessment of ONNX to LinAlg transform
 * Alex presents the new scheme for Shape Helpers.
+* Discussion on meeting time that includes Europe.
 
 Dec 20, Dec 26: Canceled
 
