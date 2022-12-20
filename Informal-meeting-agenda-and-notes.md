@@ -1,7 +1,8 @@
 # Meeting info
 
-Tuesdays from 8 to 9pm EST; Join by [WebEx](https://ibm.webex.com/meet/alexe); agenda and notes are below.
-Once a month (3rd Tuesday of the month), we will have a European friendly time at 11am-noon EST, or 5-6pm European Central Time. 
+Tuesdays from 8 to 9pm EST. Once a month (3rd Tuesday of the month), we will have a European friendly time at 11am-noon EST, or 5-6pm European Central Time. 
+
+Join by [WebEx](https://ibm.webex.com/meet/alexe); agenda and notes are below.
 
 ***
 
