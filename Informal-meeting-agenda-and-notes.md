@@ -1,19 +1,30 @@
 # Meeting info
 
-Tuesdays from 8 to 9pm EST. Once a month (3rd Tuesday of the month), we will have a European friendly time at 11am-noon EST, or 5-6pm European Central Time. 
+Our weekly informal meetings are held on [WebEx](https://ibm.webex.com/meet/alexe) each Tuesday at the following times:
 
-Join by [WebEx](https://ibm.webex.com/meet/alexe); agenda and notes are below.
+* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly),
+* 8-9pm EST, on all other Tuesdays (Asia friendly).
+
+Agenda and notes are below.
 
 ***
 
 # Future meeting (Agenda)
 
-Dec 20, Dec 26: Canceled
+## Jan 31th (8-9pm EST)
+
+## Jan 24th (8-9pm EST)
+
+## Jan 17th (11am-noon EST)
+
+## Jan 10th (8-9pm EST)
 
 ***
 # Past meeting (Notes)
 
-Dec 13:
+## Dec 20, Dec 26, Jan 3 2023: End of year break.
+
+## Dec 13th:
 
 * Stella presents their current assessment of ONNX to LinAlg transform
 * Alex presents the new scheme for Shape Helpers.
