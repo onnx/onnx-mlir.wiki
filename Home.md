@@ -2,12 +2,15 @@
 
 Welcome to the onnx-mlir wiki!
 
-We preserve [here](https://github.com/onnx/onnx-mlir/wiki/Informal-meeting-agenda-and-notes) our informal meeting agenda and notes. Everyone is welcome to join in, on Tuesdays from 8 to 9pm EST. 
-Join by [WebEx](https://ibm.webex.com/meet/alexe). 
-Feel free to contact alexe@us.ibm.com to get a 10-20min time slot on the agenda if you want time for a more formal discussion.
+If you want to become more involved and chat with some of the people working on this project, we have online meetings and a Slack channel for discussions.
 
-Discussion can continue on our [`#onnx-mlir-discussion` slack channel](https://lfaifoundation.slack.com/archives/C01J4NAL4A2) or GitHub issues.
+Our weekly informal meetings are held on [WebEx](https://ibm.webex.com/meet/alexe) each Tuesday at the following times:
 
-Our documentation is online, accessible from our main [GitHub page](https://github.com/onnx/onnx-mlir) or from our [ONNX.AI pages](https://onnx.ai/onnx-mlir). 
+* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly),
+* 8-9pm EST, on all other Tuesdays (Asia friendly).
+
+The agenda and notes for these meetings are available [here](https://github.com/onnx/onnx-mlir/wiki/Informal-meeting-agenda-and-notes). You can also contact [alexe@us.ibm.com](mailto:alexe@us.ibm.com) to request a 15+ minute time slot on the agenda to discuss a topic of interest.
+
+Continued discussions can take place in the [#onnx-mlir-discussion Slack channel](https://lfaifoundation.slack.com/archives/C01J4NAL4A2) or on GitHub issues. You may also find answers to specific questions in our online documentation, which can be accessed from our main [GitHub page](https://github.com/onnx/onnx-mlir) or the [ONNX.AI pages](https://onnx.ai/onnx-mlir).
 
 We welcome your input and contributions.
