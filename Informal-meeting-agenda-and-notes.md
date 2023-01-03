@@ -30,6 +30,10 @@ Agenda and notes are below.
 * Alex presents the new scheme for Shape Helpers.
 * Discussion on meeting time that includes Europe.
 
+**Discussion**
+* Presentation by Alex of the new infrastructure for shape helper. Presentation is [here](https://github.com/onnx/onnx-mlir/wiki/presentations/ShapeHelper-dec2022.pdf).
+* Presentation by Microsoft of their effort to convert ONNX dialect to Linalg, with examples for convolution, matmul.
+
 ## Dec 6th:
 
 **Discussion**
