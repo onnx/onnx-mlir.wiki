@@ -17,11 +17,21 @@ Agenda and notes are below.
 
 ## Jan 17th (11am-noon EST)
 
-## Jan 10th (8-9pm EST)
-
 ***
 # Past meeting (Notes)
 
+## Jan 10th (8-9pm EST)
+
+**Present:** Alex, Haruki, Kevin, Megan, Nathaniel, Philip, Soren, Stella, Tong, Tung, Leon
+
+**Discussion**
+* Soren spoke about the status of his PR, which are almost ready to be merged. Discussion about Krnl.Constants
+* Tong spoke about his experiment with Linalg and asked MS for their insight for OneShot memory handling.
+* Philip spoke about the process of upgrading to OpSet 18. Proposal is that when an op changes too much, we keep a version of the old so that folks upgrading the op do not have to upgrade all different backends. Well received.
+* Alex spoke about shape inference, discussion ensued about having builders that will automatically upgrade the output type of the operation.
+* Stella proposed a rotation for the upgrade of LLVM. MS proposed to do 1 month at a time, Gorq is onboard with this idea, and so is IBM. Proposal is to model the upgrading process like mlir PyTorch, but at a cadence of once every 2 weeks. The person updating LLVM does not necessarily does all the work as there are sometimes very difficult upgrades. Keeping a good process for communication is key so that expertise of others can be easily tapped.
+* Stella also proposed to have a tighter system to verify packages to avoid issues that may have arisen elsewhere. Proposal will come soon.
+ 
 ## Dec 20, Dec 26, Jan 3 2023: End of year break.
 
 ## Dec 13th:
@@ -43,7 +53,7 @@ Tung suggested that we can use the constant folding method to perform in the act
 
 Tong reported on his ongoing experiment with ONNX to LinAlg, Gong reported on fixing the build and performing more tests before pushing new docker images, Tung presented his interface for symbolic analysis for determining identical runtime (aka question mark) values during shape inference. Alex reported on his progress to the upgrade of shape helper data structures
 
-**Present:** Alex, Gong, Haruki, Kiyo, Philip, Soren, Tian, Tong, Tunk, Yasushi
+**Present:** Alex, Gong, Haruki, Kiyo, Philip, Soren, Tian, Tong, Tung, Yasushi
 
 **Discussion**
 
