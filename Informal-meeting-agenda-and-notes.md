@@ -5,7 +5,7 @@ Our weekly informal meetings are held on [WebEx](https://ibm.webex.com/meet/alex
 * 11am-noon EST on the 3rd Tuesday of the month (Europe friendly),
 * 8-9pm EST, on all other Tuesdays (Asia friendly).
 
-Agenda and notes are below.
+Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-mlir-public-meeting). Agenda and notes are below.
 
 ***
 
@@ -15,10 +15,23 @@ Agenda and notes are below.
 
 ## Jan 24th (8-9pm EST)
 
-## Jan 17th (11am-noon EST)
-
 ***
 # Past meeting (Notes)
+
+## Jan 17th (11am-noon EST)
+
+**Present:** Alex, Shay, Charles, Ferdinand, Liam, Luis, Max, Megan, Philip, Soren, Stella, Tong, plus folks in meeting rooms without a direct connection.
+
+**Discussion**
+
+* AMD presented their folks as well as their onnx-mlir effort. They use onnx for their production compiler and translate onnx dialect to TOSA. Current coverage is about 90 patterns for torch-mlir to TOSA, 150 for TF to TOSA, much fewer for onnx-mlir. Currently focusing on static shapes. Interested in contributing more of their internal code to onnx-mlir, very interested in the effort to keep onnx-mlir in sync with LLVM.
+* Alex: For any new backend such as TOSA, we are interested in as complete a coverage as possible, with well defined support. Ops can be documented using [this script](https://github.com/onnx/onnx-mlir/blob/main/utils/documentOps.py), introduced in PR [1475](https://github.com/onnx/onnx-mlir/pull/1475).
+* Luis: ONNX is not able to handle many of the quantization patterns used by AMD.
+* Alex: please contribute to the ONNX roadmap effort.
+* Philip: How much of your code is internal and what is the intention for the future?
+* Luis: We will contribute more ops based on op prioritization.
+* Stella: opened issue on how to have a schedule for LLVM updates
+* Philip (Grow): will drop PR for opset 18, will be 2-3 ops still to update, including split with an extra param.
 
 ## Jan 10th (8-9pm EST)
 
