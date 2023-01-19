@@ -11,14 +11,14 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
-## Jan 31th (8-9pm EST)
+## Jan 31th 2023 (8-9pm EST)
 
-## Jan 24th (8-9pm EST)
+## Jan 24th 2023 (8-9pm EST)
 
 ***
 # Past meeting (Notes)
 
-## Jan 17th (11am-noon EST)
+## Jan 17th 2023 (11am-noon EST)
 
 **Present:** Alex, Shay, Charles, Ferdinand, Liam, Luis, Max, Megan, Philip, Soren, Stella, Tong, plus folks in meeting rooms without a direct connection.
 
@@ -33,7 +33,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Stella: opened issue on how to have a schedule for LLVM updates
 * Philip (Grow): will drop PR for opset 18, will be 2-3 ops still to update, including split with an extra param.
 
-## Jan 10th (8-9pm EST)
+## Jan 10th 2023 (8-9pm EST)
 
 **Present:** Alex, Haruki, Kevin, Megan, Nathaniel, Philip, Soren, Stella, Tong, Tung, Leon
 
@@ -45,9 +45,9 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Stella proposed a rotation for the upgrade of LLVM. MS proposed to do 1 month at a time, Gorq is onboard with this idea, and so is IBM. Proposal is to model the upgrading process like mlir PyTorch, but at a cadence of once every 2 weeks. The person updating LLVM does not necessarily does all the work as there are sometimes very difficult upgrades. Keeping a good process for communication is key so that expertise of others can be easily tapped.
 * Stella also proposed to have a tighter system to verify packages to avoid issues that may have arisen elsewhere. Proposal will come soon.
  
-## Dec 20, Dec 26, Jan 3 2023: End of year break.
+## Dec 20, Dec 26 2022, Jan 3 2023: End of year break.
 
-## Dec 13th:
+## Dec 13th 2022:
 
 * Stella presents their current assessment of ONNX to LinAlg transform
 * Alex presents the new scheme for Shape Helpers.
@@ -57,7 +57,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Presentation by Alex of the new infrastructure for shape helper. Presentation is [here](https://github.com/onnx/onnx-mlir/wiki/presentations/ShapeHelper-dec2022.pdf).
 * Presentation by Microsoft of their effort to convert ONNX dialect to Linalg, with examples for convolution, matmul.
 
-## Dec 6th:
+## Dec 6th 2022:
 
 **Discussion**
 
@@ -70,7 +70,7 @@ Tong reported on his ongoing experiment with ONNX to LinAlg, Gong reported on fi
 
 **Discussion**
 
-## Nov 29th:
+## Nov 29th 2022:
 
 **Present:** Alex, Gong, Haruki, Kiyo, Philip, Soren, Tian, Tong, Tunk, Yasushi
 
@@ -84,11 +84,7 @@ Tung also asked about its interaction with constant folding. Soren will look int
 
 [DisposableElementsAttr Presentation PDF link](/onnx/onnx-mlir/wiki/presentations/DisposableElementsAttr202212.pdf "DisposableElementsAttr Presentation PDF")
 
-## Nov 22nd: 
-
-Canceled for Thanksgiving.
-
-## Nov 15th
+## Nov 15th 2022:
 
 **Present:** Alex, Stella, Brad, Gong, Haruki, Kiyo, Philip, Rama, Soren, Tian, Tong, Tunk, Yasushi
 
@@ -99,7 +95,7 @@ Canceled for Thanksgiving.
 * Alex indicated that if inlining is done within MLIR (pending useful support), it might be easier to develop target-specific set of rules that can be applied. Agreed that support for customization for different target is needed.
 * Stella concluded that there is general agreement on supporting model local function and they will investigate ways to go forward. Stella/Alex: potentially starting to inline all functions and progressively backing off from that "safe" heuristic.
 
-## Nov 1st
+## Nov 1st 2022
 
 **Agenda:**
 * Presentation on accelerator infrastructure and NNPA by Tung.
@@ -113,7 +109,7 @@ Canceled for Thanksgiving.
 * Philip: Can we move faster on supporting onnx 18; can we be pulling it the latest as it comes. Philip's goal; 18 has a lot of functions and it will be a pretty big change. Also changes 
 * Soren: issue open by Stella about model local function. Otherwise the current draft has some support for them, and we should have it backed up with tests. Some of the functions are currently caught as operations directly, such as greater-or-equal. 
 
-## Oct 25th
+## Oct 25th 2022
 
 **Agenda:**
 * Discussion led by Microsoft on their teams goal for onnx-mlir.
@@ -124,7 +120,7 @@ Canceled for Thanksgiving.
 
 * Presentation on the desire of Microsoft to lower ONNX dialect to MLIR dialects such as Linalg (primary target) and Affine. Microsoft wants to use a common dialect for optimizations of models coming from multiple sources, including ONNX. Some discussion ensued about specific aspects, such as needs for supporting dynamic dimensions and maps needed for certain accelerators. Interest from IBM too to get to a more standard MLIR approach, requested info on how well Linalg performs for CPU targets, say for example on MatMul. Reception was generally positive. Philip suggested that we possibly ask contributors to conversion passes (ONNX to xxx) to regularly report on their progress so that we can be aware of the progress of the respective projects.
 
-## Oct 18th
+## Oct 18th 2022
 
 **Present:** Tung, Gong, Tong, Kiyo, Philip, Soren, Kevin, Haruki, Alex, Brad
 
@@ -139,7 +135,7 @@ Canceled for Thanksgiving.
   * Step 3: do lazy constant propagation, you could record the list of operations, do a tree of computation. That can do more to reduce memory. Right now, we could create a lot of intermediate results that need memory that is only freed at the end of the computation.Tung there is also a construct and fold, currently we don't support it in ONNX but it would be good.
   * First step: replace buffer pool with dense attribute to be more MLIR, which should be a substitution of 
 
-## Oct 11th 
+## Oct 11th 2022
 
 **Present:** Tung, Gong, Tong, Kiyo, Philip, Soren, Kevin, Haruki, Alex
 
