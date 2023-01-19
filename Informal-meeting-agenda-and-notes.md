@@ -44,8 +44,6 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Alex spoke about shape inference, discussion ensued about having builders that will automatically upgrade the output type of the operation.
 * Stella proposed a rotation for the upgrade of LLVM. MS proposed to do 1 month at a time, Gorq is onboard with this idea, and so is IBM. Proposal is to model the upgrading process like mlir PyTorch, but at a cadence of once every 2 weeks. The person updating LLVM does not necessarily does all the work as there are sometimes very difficult upgrades. Keeping a good process for communication is key so that expertise of others can be easily tapped.
 * Stella also proposed to have a tighter system to verify packages to avoid issues that may have arisen elsewhere. Proposal will come soon.
- 
-## Dec 20, Dec 26 2022, Jan 3 2023: End of year break.
 
 ## Dec 13th 2022:
 
