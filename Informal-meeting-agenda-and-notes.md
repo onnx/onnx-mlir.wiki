@@ -18,7 +18,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 ***
 # Past meeting (Notes)
 
-## Jan 17th 2023 (11am-noon EST)
+## Jan 17th 2023
 
 **Present:** Alex, Shay, Charles, Ferdinand, Liam, Luis, Max, Megan, Philip, Soren, Stella, Tong, plus folks in meeting rooms without a direct connection.
 
@@ -33,7 +33,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Stella: opened issue on how to have a schedule for LLVM updates
 * Philip (Grow): will drop PR for opset 18, will be 2-3 ops still to update, including split with an extra param.
 
-## Jan 10th 2023 (8-9pm EST)
+## Jan 10th 2023
 
 **Present:** Alex, Haruki, Kevin, Megan, Nathaniel, Philip, Soren, Stella, Tong, Tung, Leon
 
