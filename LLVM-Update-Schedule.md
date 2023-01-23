@@ -1,6 +1,6 @@
 # Update Process #
 
-
+Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/main/docs/UpdatingLLVMCommit.md).
 
 # Schedule for LLVM updates #
 
