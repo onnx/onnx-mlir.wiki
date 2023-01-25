@@ -4,10 +4,10 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 
 # Schedule for LLVM updates #
 
-| Week (Monday) | Name | Github Username |
-| --- | --- | --- |
-| 2023-01-23  | Nathaniel McVicar | [NathanielMcVicar](https://github.com/NathanielMcVicar) |
-| 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) |
-| 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) |
+| 2 Week period starting on (Monday) | Name | Github Username | Company |
+| --- | --- | --- | --- |
+| 2023-01-23  | Nathaniel McVicar | [NathanielMcVicar](https://github.com/NathanielMcVicar) | MS |
+| 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | MS |
+| 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM |
 
 Backup: TBD
