@@ -11,12 +11,43 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
-## Jan 31th 2023 (8-9pm EST)
+## Feb 28th 2023 (8-9pm EST)
 
-## Jan 24th 2023 (8-9pm EST)
+## Feb 21st 2023 (11am-noon EST): Europe friendly time
+
+## Feb 14th 2023 (8-9pm EST)
+
+## Feb 7th 2023 (8-9pm EST)
+
+## Jan 31th 2023 (8-9pm EST)
 
 ***
 # Past meeting (Notes)
+
+## Jan 24th 2023 
+
+**Present:** Alex, Haruki, Kevin, Nathaniel, Soren, Tong, Tung, Yasushi
+
+**Discussion**
+
+* Alex for Stella: please add name/companies for LLLVM schedule [here](https://github.com/onnx/onnx-mlir/wiki/LLVM-Update-Schedule). IBM will contribute, Nathaniel indicated that he can reach out to MHLO folks, Alex will reach to AMD folks.
+
+* Soren: Posted an issue about possible slowdown of `onnx-mlir` due to printing of large arrays of constant (issue #1963). Temporary solution is listed there. Soren will have a long term fix soon. `DisposableElementAttr` are very efficient in general, when we print (e.g. for some `onnx-mlir` target and/or `onnx-mlir-opt`, these attributes are printed as `DenseElementAttr`. If re-ingested, they will remain as `DenseElementAttr` (along with the memory overhead they have). If constant shape analysis is performed, constants will be transformed back to `DisposableElementAttr`, but memory used by `DenseElementAttr` will not be freed. There is one pass along in the `onnx-mlir` driver that appears to use/result in some slowdown, that is what Soren will address.
+
+* Tong mentioned that there is a bug when re-ingesting mlir files, he will open a PR for this.
+
+* Tong is looking into one shot buffers to be used in onnx-mlir and encountered an issue that he is solving now.
+
+* Tung is working on better memory copying (in transpose) to move from individual load/store to blocks of memcpy. Reports good results, discussion ensued on how to possibly make the optimization more general as many other places may benefit from it.
+
+* Yasushi is working on ONNX Unique Op and investigate an inspector/executor and will consider also over-allocating data first, computing  the unique elements, and then possibly copying the relevant data into a smaller memory buffer (if required).
+
+* Haruki is working on the ONNX ConvTranspose op.
+
+* Nathaniel has taken the first slot for porting the green LLVM build into onnx-mlir
+
+* Alex has added Index Expression support for float as needed for some ONNX ops (e.g. Resize). Working out a few bugs before asking for reviews. 
+
 
 ## Jan 17th 2023
 
