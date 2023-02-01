@@ -19,10 +19,22 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## Feb 7th 2023 (8-9pm EST)
 
-## Jan 31th 2023 (8-9pm EST)
+
 
 ***
 # Past meeting (Notes)
+
+## Jan 31th 2023
+
+**Present:** Alex, Haruki, Kiyo, Philip, Rama, Soren, Stella, Tong, Tung, Yasushi
+
+**Discussion:**
+
+* Stella: participation from 6 folks for the LLVM update, ideally we would have a few more. 
+* Philip: progress with the Opset 18. Short discussion about handling of functions. Current proposal is to do it in the front end under directives (opt in and opt out list as string). Stella recommended use of config file (clang has support for this). Alex suggested that there is also a high level control (triple, cpu, machine, target can trigger a custom list).
+* Tung: Issued a PR for handling of conversion pattern. No objections voiced.
+* Alex: new shape inference analysis hooked to the new mechanism.
+* Alex: current webex is tied to an individual, not great when going in vacation. Will investigate either zoom or account for meeting.
 
 ## Jan 24th 2023 
 
