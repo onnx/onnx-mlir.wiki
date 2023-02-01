@@ -34,6 +34,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Philip: progress with the Opset 18. Short discussion about handling of functions. Current proposal is to do it in the front end under directives (opt in and opt out list as string). Stella recommended use of config file (clang has support for this). Alex suggested that there is also a high level control (triple, cpu, machine, target can trigger a custom list).
 * Tung: Issued a PR for handling of conversion pattern. No objections voiced.
 * Alex: new shape inference analysis hooked to the new mechanism.
+* Alex: mentioned that ONNX is considering creating a compiler SIG. No opinion voiced either way.
 * Alex: current webex is tied to an individual, not great when going in vacation. Will investigate either zoom or account for meeting.
 
 ## Jan 24th 2023 
