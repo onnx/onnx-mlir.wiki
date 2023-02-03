@@ -2,8 +2,8 @@
 
 Our weekly informal meetings are held on zoom each Tuesday at the times below. Note that each meeting time has a different zoom link.
 
-* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly): [zoom link](https://zoom.us/j/99147641570).
 * 8-9pm EST, on all other Tuesdays (Asia friendly): [zoom link](https://zoom.us/j/99010966965).
+* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly): [zoom link](https://zoom.us/j/99147641570).
 
 Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-mlir-public-meeting). Agenda and notes are below.
 
