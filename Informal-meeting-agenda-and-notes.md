@@ -19,7 +19,17 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## Feb 7th 2023 (8-9pm EST)
 
+**Present:** Haruki, Kiyo, Philip, Soren, Tung, Yasushi
 
+**Discussion:**
+
+* Philip: links to some models in the python backend test were broken. ONNX will provide a patch soon. Stella created a PR to temporarily disabled these models in onnx-mlir
+
+* Haruki: talked about his PR about ConvTransposeOp. Phillip & Tung suggested to have a new pass in `src/Transpose/ONNX`
+
+* Soren: constant propagation is slow for f32-f16 conversion. Will SIMDize the conversion (perhaps, for x86 first).
+
+* Tung: mentioned that Stella updated LLVM commit in onnx-mlir. Thanks Stella!
 
 ***
 # Past meeting (Notes)
