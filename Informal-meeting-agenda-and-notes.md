@@ -17,7 +17,13 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## Feb 14th 2023 (8-9pm EST)
 
-## Feb 7th 2023 (8-9pm EST)
+**Topics**
+* Charles (IBM) on runtime and release issues.
+
+***
+# Past meeting (Notes)
+
+## Feb 7th 2023
 
 **Present:** Haruki, Kiyo, Philip, Soren, Tung, Yasushi
 
@@ -30,9 +36,6 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Soren: constant propagation is slow for f32-f16 conversion. Will SIMDize the conversion (perhaps, for x86 first).
 
 * Tung: mentioned that Stella updated LLVM commit in onnx-mlir. Thanks Stella!
-
-***
-# Past meeting (Notes)
 
 ## Jan 31th 2023
 
