@@ -4,18 +4,18 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 
 # Schedule for LLVM updates #
 
-| 2 Week period starting on (Monday) | Name | Github Username | Company |
-| --- | --- | --- | --- |
-| 2023-01-23 | Christopher Bate | [christopherbate](https://github.com/christopherbate) | Nvidia |
-| 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | MS |
-| 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM |
-| 2023-03-06 | Nathaniel McVicar | [NathanielMcVicar](https://github.com/NathanielMcVicar) | MS |
-| 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD |
-| 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq |
-| 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1)| IBM |
-| 2023-05-01 | TBD | | |
-| 2023-05-15 | TBD | | |
-| 2023-05-29 | TBD | | |
+| 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
+| --- | --- | --- | --- | --- |
+| 2023-01-23 | Christopher Bate | [christopherbate](https://github.com/christopherbate) | Nvidia | done |
+| 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | MS | done |
+| 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
+| 2023-03-06 | Nathaniel McVicar | [NathanielMcVicar](https://github.com/NathanielMcVicar) | MS | |
+| 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | |
+| 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq | |
+| 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1)| IBM | |
+| 2023-05-01 | TBD | | | |
+| 2023-05-15 | TBD | | | |
+| 2023-05-29 | TBD | | | |
 
 
 Backup: TBD
