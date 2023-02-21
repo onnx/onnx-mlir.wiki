@@ -28,6 +28,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Mike: working on LLVM update and bugs occurring on Jenkins, getting the environment working for that.
 * Philip: question to AMD about their need for ONNX preprocessing. Imurillo: due to two reasons: one for handling quantization and two for bugs in the torch to onnx converter (would like to push fixes there eventually).
 Imurillo: questions about how to get/see which model zoo compile. Gong: scan the zoo repo for .onnx file as the manifest is not up to date. Alex: exclude some models that have unsupported ops (many quantization and small int benchmarks).
+* Philip: is LLVM good at auto-simd? Alex: in my experience, it is very good at handling vector operations introduced by the Vector dialect, less so when doing auto-simd.
 * Alex: ONNX steering committee created a new Compilers SIG group, Philip and Alex to co-lead. Will have one meeting a month, currently scheduled as part of an onnx-mlir open source meeting.
 
 ## Feb 14th 2023 (8-9pm EST)
