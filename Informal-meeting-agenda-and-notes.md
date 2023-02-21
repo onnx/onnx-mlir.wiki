@@ -15,13 +15,21 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## Feb 21st 2023 (11am-noon EST): Europe friendly time
 
-## Feb 14th 2023 (8-9pm EST)
-
-**Topics**
-* Charles (IBM) on runtime and release issues.
 
 ***
 # Past meeting (Notes)
+
+## Feb 14th 2023 (8-9pm EST)
+
+**Present:** Alex, Charles, Gong, Haruki, Kevin, Kiyo, Philip, Rama, Soren, Tong, Tung, Yasushi
+
+**Discussion:**
+* Charles: presents changes to amTensorList interface. No-one has issues.
+* Charles: discussions about releases. Philip suggests that they are timed with upgrades to opsets (meaning when we can ingest the new operations, not necessarily lower them to all backends).
+* Tung: constant attributes, when emit ONNX IR, printout has disposable attribute, which cannot be re-imported into onnx-mlir. Soren will look into the issue.
+* Tong: PR for folding exposed some issues. Soren suggested to look at his PR for inspiration.
+* Gong: issue about download error; disabled and will update with ONNX (new release).
+* Stella: addresses the topic of warning as errors. Folks are generally in favor. MS has its build clean on Windows. Suggest that we try to have bots that build on Linux with our settings to force LLVM/MLIR developers to address warning when pushing LLVM/MLIR code. Gong was going to look into it. Stella to give pointers. Philip: LLVM gives sometimes deprecation warnings, it would force us to deprecate right away (more work now, less later).
 
 ## Feb 7th 2023
 
