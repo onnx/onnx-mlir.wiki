@@ -8,7 +8,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | --- | --- | --- | --- | --- |
 | 2023-01-23 | Christopher Bate | [christopherbate](https://github.com/christopherbate) | Nvidia | done |
 | 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | MS | done |
-| 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
+| 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2023-03-06 | Nathaniel McVicar | [NathanielMcVicar](https://github.com/NathanielMcVicar) | MS | |
 | 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | |
 | 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq | |
