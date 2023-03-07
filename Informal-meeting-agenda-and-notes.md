@@ -11,12 +11,27 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
-## Feb 28th 2023 (8-9pm EST)
+## March 7th (Asia friendly: 8-9pm EST)
 
+## March 14 (Asia friendly: 8-9pm EST)
 
+## March 21 (Europe friendly: 11am-noon EST)
+
+## March 28 (Asia friendly: 8-9pm EST)
 
 ***
 # Past meeting (Notes)
+
+## Feb 28th 2023
+
+**Present:** Alex, Gong, Haruki, Kevin, Philip, Soren, Stella, Tong, Tung
+
+**Discussion:**
+* Discussion on tests and performance measurements. Windows currently does not run Backend Tests (consensus: probably ok as they run elsewhere). Issue for performance as they need dedicated servers. Gong states that all our CIs run on shared machines. Alex states that we have support for performance testing (see `make check-onnx-perf`) of simple operations. Philip states that LVM has support for performance estimation (MCA? Not sure if I got the acronym correctly). 
+* Philip: will complete PR for opset 18; Gong asked if we can migrate to 18.1 (all agree).
+* Tong reported on progress with enabling Fold; Soren  mentioned the approach in his old PR, Tong to look at again.
+* Tung: mentioned work on Bertsquad model, issue with custom ops defined/used in ORT. Also mentioned his new work on Shape Transform to optimize consecutive transforms.
+* Alex did a quick demo of `utils/fixLitTest.py` to analyze lit test (`-t` option to run each test in a lit file individually; `-tdf xxx` to run only one test (`xxx`) and get the commands to manually compile and compare, and finally the `-r` flag to repair tests that fails).
 
 ## Feb 21st 2023
 
