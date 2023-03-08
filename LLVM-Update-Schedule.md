@@ -19,3 +19,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 
 
 Backup: TBD
+
+# Tips & Tricks #
+
+- The first build on Windows/Jenkins of an LLVM update can sometimes time out or run out of space. This is because LLVM needs to be rebuilt instead of using the caches. If you are doing an update and the first build fails because of these reasons, feel free to restart the build - this should use the cache and succeeed. If it continues to fail, you should investigate.
