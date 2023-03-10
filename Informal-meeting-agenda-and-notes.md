@@ -11,16 +11,33 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
-## March 7th (Asia friendly: 8-9pm EST)
+***
 
 ## March 14 (Asia friendly: 8-9pm EST)
+* Presentation of shape transfer ops by Tung.
 
 ## March 21 (Europe friendly: 11am-noon EST)
 
 ## March 28 (Asia friendly: 8-9pm EST)
 
 ***
+
 # Past meeting (Notes)
+
+***
+
+## March 7th
+
+**Present:** Alex, Charles, Gong, Haruki, Kiyo, Megan, Michael, Philip, Soren, Stella, Tong, Tung, Weon
+
+**Discussion:**
+* Stella: plea for more MLIR/LLVM to ONNX-MLIR volunteers, ideally 2 per company. Alex suggested that we wait until Groq/AMD have gone through one round and ask if they would be willing to up it to 2 folks per cycle.
+* Stella: added advice to volunteers, namely that sometimes the Window build run out of time. Simply re-launch the update and it will complete, as the MLIR/LLVM build, which takes a lot of time, is cached.
+* Soren: Wants to decouple disposableElementAttribute from the ONNX dialect, as they need it internally at Groq for another dialect. That made sense to all of us. Soren suggested creating better interfaces to access key data; Tung/Alex suggested possibly creating a new dialect (possibly in the MLIR dir, or a new one) that has only the constant operations relating to disposable element attributes, so that they may be reused by "any" dialects.
+* Tung mentioned the new shapeTransfer operation, which let us combine data transformations. Tung will make a presentation next time.
+* Philip completed the Opset 1.18 PR, with more to come for Split and another op.
+* Charles mentioned creating an issue to track all the must-fix issues prior to cutting a branch associated with the new Opset.
+* Alex mentioned progress on SIMD for elementary ops.
 
 ## Feb 28th 2023
 
