@@ -36,6 +36,8 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Haruki: ConvTranspose is now supported in onnx-mlir. Donot decompose ConvTranspose if MHLO is enabled since MHLO uses its specific decomposition.
 * Tung: Presentation of ShapeTransform operation for optimizing data transformation
 
+[Presentation of ShapeTransform operation PDF link](/onnx/onnx-mlir/wiki/presentations/ShapeTransformOp-mar2023.pdf "Presentation of ShapeTransform operation PDF")
+
 ## March 7th
 
 **Present:** Alex, Charles, Gong, Haruki, Kiyo, Megan, Michael, Philip, Soren, Stella, Tong, Tung, Weon
