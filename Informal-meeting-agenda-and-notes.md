@@ -13,9 +13,6 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ***
 
-## March 14 (Asia friendly: 8-9pm EST)
-* Presentation of shape transfer ops by Tung.
-
 ## March 21 (Europe friendly: 11am-noon EST)
 
 ## March 28 (Asia friendly: 8-9pm EST)
@@ -25,6 +22,19 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 # Past meeting (Notes)
 
 ***
+
+## March 14 (Asia friendly: 8-9pm EST)
+
+**Present:** Gong, Haruki, Kiyo, Michael, Philip, Soren, Tong, Tung
+
+**Discussion:**
+* Phillip: working on opset 18 transition.
+* Soren, Tong: a hybrid pass for onnx-to-onnx transformation: decomposition, shape inference, op fusion, constant propagation, canonicalization 
+* Michael: will resume onnx-mlir work soon.
+* Gong: improved onnx model zoo report to handle timeout. Timeout is set to 30 minutes by default.
+* Yasushi: issue with bidaf model, LLVM tools failed to handle very large array of strings => out-of-memory
+* Haruki: ConvTranspose is now supported in onnx-mlir. Donot decompose ConvTranspose if MHLO is enabled since MHLO uses its specific decomposition.
+* Tung: Presentation of ShapeTransform operation for optimizing data transformation
 
 ## March 7th
 
