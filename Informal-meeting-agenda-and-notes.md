@@ -4,6 +4,7 @@ Our weekly informal meetings are held on zoom each Tuesday at the times below. N
 
 * 8-9pm EST, on all other Tuesdays (Asia friendly): [zoom link](https://zoom.us/j/99010966965).
 * 11am-noon EST on the 3rd Tuesday of the month (Europe friendly): [zoom link](https://zoom.us/j/99147641570).
+* Up-to-date online calendar: [LFAI ONNX Compiler SIG](https://lists.lfaidata.foundation/g/onnx-sig-compilers/calendar).
 
 Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-mlir-public-meeting). Agenda and notes are below.
 
