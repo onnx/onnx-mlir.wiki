@@ -102,7 +102,7 @@ Luis: questions about how to get/see which model zoo compile. Gong: scan the zoo
 * Philip: is LLVM good at auto-simd? Alex: in my experience, it is very good at handling vector operations introduced by the Vector dialect, less so when doing auto-simd.
 * Alex: ONNX steering committee created a new Compilers SIG group, Philip and Alex to co-lead. Will have one meeting a month, currently scheduled as part of an onnx-mlir open source meeting.
 
-## Feb 14th 2023 (8-9pm EST)
+## Feb 14th 2023
 
 **Present:** Alex, Charles, Gong, Haruki, Kevin, Kiyo, Philip, Rama, Soren, Tong, Tung, Yasushi
 
