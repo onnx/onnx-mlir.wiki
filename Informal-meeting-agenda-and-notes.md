@@ -11,9 +11,12 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
+## April 25th (Asia friendly time: 8-9pm EST)
+## April 18th (Europe friendly time: 11am-noon EST)
+## April 11th (Asia friendly time: 8-9pm EST)
+## April 4th (Asia friendly time: 8-9pm EST)
+
 ***
-
-
 
 ***
 
@@ -23,7 +26,8 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## March 28 
 
-**Present:** Alexandre, Chen, Haruki, Gong, Kiyo, Megan, Michael, Philip, Tong, Tung, Soren, Yasushi,
+**Present:** Alexandre, Chen, Haruki, Gong, Kiyo, Megan, Michael, Philip, Tong, Tung, Soren, Yasushi
+
 **Discussion:**
 * Philip: NNPA file with reference to zdnn header file break build. Answer: set the right CMAKE flag (`-DONNX_MLIR_ACCELERATORS=NNPA`), should work. Will open issue if does not work.
 * Alex: status about opaque pointers. Tung: needed in KRNL to LLVM (for `OMTensors`, need type and shape passed via pointers), so this will break our current scheme.
