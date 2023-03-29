@@ -13,9 +13,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ***
 
-## March 21 (Europe friendly: 11am-noon EST)
 
-## March 28 (Asia friendly: 8-9pm EST)
 
 ***
 
@@ -23,7 +21,32 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ***
 
-## March 14 (Asia friendly: 8-9pm EST)
+## March 28 
+
+**Present:** Alexandre, Chen, Haruki, Gong, Kiyo, Megan, Michael, Philip, Tong, Tung, Soren, Yasushi,
+**Discussion:**
+* Philip: NNPA file with reference to zdnn header file break build. Answer: set the right CMAKE flag (`-DONNX_MLIR_ACCELERATORS=NNPA`), should work. Will open issue if does not work.
+* Alex: status about opaque pointers. Tung: needed in KRNL to LLVM (for `OMTensors`, need type and shape passed via pointers), so this will break our current scheme.
+* Chen (Bytedance): want to contribute to LLVM update. Alex pointed him to the wiki page to add his name.
+* Philip: within one or two ops for release 18, has to do some NNPA work to get it finalized.
+* Soren: Try to remove operations with neutral elements (e.g. add 0, mul 1...). PR 2114. Test for large constant equality: SSA is used for values and attributes, difficult for large constants. Agreed it's ok to have to explicitly compare, not just do pointer compare.
+* Tung: work on quantized model, adding missing ops.
+* Yasushi: problem with Bidaf9 in model zoo (#2084) maybe too many strings, +70k, currently crashes. If anyone has ideas, please provide on issue.
+* Tong: Worked on node location in the frontend translator.
+* Haruki: investigate accuracy issues (#1933), ideas are welcome.
+* Alexandre: tool to scan `.s` and `.so` for simd code (`utils/analyse_simd.py`), and simd models for x86 & IBM Z.
+
+## March 21
+
+**Present:** Alexandre, Charles, Gong, Imurillo, Maximilian (and team), Megan, Mike, Philip, Soren
+
+**Discussion:**
+* Maximilian: LLVM update went well, there are opaque ptr that are default on, new thing for LLVM. Disabled it in MLIR for now as they opaque ptr cannot be used as is in Krnl to LLVM pass as of now.
+* Philip: would like to have mechanisms to select which patterns to use. Will take a look at TorchMLIR decompositions for the pattern they use.
+* Soren: Update to opset 18: reduction uses axis attribute and input. Refactor to have code only for one (input) to avoid redundancy.
+* Soren: Hybrid pattern base shape inference works, disabled by a flag.
+
+## March 14
 
 **Present:** Gong, Haruki, Kiyo, Michael, Philip, Soren, Tong, Tung
 
