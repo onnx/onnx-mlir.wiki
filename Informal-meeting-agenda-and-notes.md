@@ -11,10 +11,10 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
-## April 25th (Asia friendly time: 8-9pm EST)
-## April 18th (Europe friendly time: 11am-noon EST)
-## April 11th (Asia friendly time: 8-9pm EST)
-## April 4th (Asia friendly time: 8-9pm EST)
+## April 25th 2023 (Asia friendly time: 8-9pm EST)
+## April 18th 2023 (Europe friendly time: 11am-noon EST)
+## April 11th 2023 (Asia friendly time: 8-9pm EST)
+## April 4th 2023 (Asia friendly time: 8-9pm EST)
 
 ***
 
@@ -24,7 +24,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ***
 
-## March 28 
+## March 28 2023 
 
 **Present:** Alexandre, Chen, Haruki, Gong, Kiyo, Megan, Michael, Philip, Tong, Tung, Soren, Yasushi
 
@@ -40,7 +40,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Haruki: investigate accuracy issues (#1933), ideas are welcome.
 * Alexandre: tool to scan `.s` and `.so` for simd code (`utils/analyse_simd.py`), and simd models for x86 & IBM Z.
 
-## March 21
+## March 21 2023 
 
 **Present:** Alexandre, Charles, Gong, Imurillo, Maximilian (and team), Megan, Mike, Philip, Soren
 
@@ -50,8 +50,8 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 * Soren: Update to opset 18: reduction uses axis attribute and input. Refactor to have code only for one (input) to avoid redundancy.
 * Soren: Hybrid pattern base shape inference works, disabled by a flag.
 
-## March 14
-
+## March 14 2023 
+ 
 **Present:** Gong, Haruki, Kiyo, Michael, Philip, Soren, Tong, Tung
 
 **Discussion:**
@@ -65,7 +65,7 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 [Presentation of ShapeTransform operation PDF link](/onnx/onnx-mlir/wiki/presentations/ShapeTransformOp-mar2023.pdf "Presentation of ShapeTransform operation PDF")
 
-## March 7th
+## March 7th 2023 
 
 **Present:** Alex, Charles, Gong, Haruki, Kiyo, Megan, Michael, Philip, Soren, Stella, Tong, Tung, Weon
 
