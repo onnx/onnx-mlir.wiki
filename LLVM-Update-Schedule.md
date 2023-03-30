@@ -13,8 +13,8 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq | |
 | 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1)| IBM | |
-| 2023-05-01 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | |
-| 2023-05-15 | TBD | | | |
+| 2023-05-01 | TBD | | | |
+| 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | |
 | 2023-05-29 | TBD | | | |
 
 
