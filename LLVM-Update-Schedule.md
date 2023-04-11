@@ -23,16 +23,16 @@ Tentative Proposed based on history:
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
-| 2023-05-29 |  |  | Grog | |
-| 2023-06-12 |  |  | Nvidia | |
-| 2023-06-26 |  |  | MS | |
-| 2023-07-10 |  |  | AMD | |
-| 2023-07-24 |  |  | IBM | |
-| 2023-08-07 |  |  | Grog | |
-| 2023-08-21 |  |  | ByteDance | |
-| 2023-09-04 |  |  | MS | |
-| 2023-09-18 |  |  | AMD | |
-| 2023-10-02 |  |  | IBM | |
+| 2023-05-29 |  |  | Grog | Subject to change: Just a proposal example |
+| 2023-06-12 |  |  | Nvidia | Subject to change: Just a proposal example |
+| 2023-06-26 |  |  | MS | Subject to change: Just a proposal example |
+| 2023-07-10 |  |  | AMD | Subject to change: Just a proposal example |
+| 2023-07-24 |  |  | IBM | Subject to change: Just a proposal example |
+| 2023-08-07 |  |  | Grog | Subject to change: Just a proposal example |
+| 2023-08-21 |  |  | ByteDance | Subject to change: Just a proposal example |
+| 2023-09-04 |  |  | MS | Subject to change: Just a proposal example |
+| 2023-09-18 |  |  | AMD | Subject to change: Just a proposal example |
+| 2023-10-02 |  |  | IBM | Subject to change: Just a proposal example |
 
 Backup: TBD
 
