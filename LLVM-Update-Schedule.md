@@ -17,19 +17,22 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | |
 
 
-Proposed (Companies to fill in reps if we agree on cadence)
+Tentative Proposed based on history:
+  * [Nvidia, MS, AMD, IBM, Grog, ByteDance, MS, AMD, IBM, Grog] then repeat
+  * Companies to fill in reps if we agree on cadence.
+
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
 | 2023-05-29 |  |  | Grog | |
 | 2023-06-12 |  |  | Nvidia | |
 | 2023-06-26 |  |  | MS | |
-| 2023-07-10 |  |  | IBM | |
-| 2023-07-24 |  |  | MS | |
-| 2023-08-07 |  |  | AMD | |
-| 2023-08-21 |  |  | Groq | |
-| 2023-09-04 |  |  | IBM | |
+| 2023-07-10 |  |  | AMD | |
+| 2023-07-24 |  |  | IBM | |
+| 2023-08-07 |  |  | Grog | |
+| 2023-08-21 |  |  | ByteDance | |
+| 2023-09-04 |  |  | MS | |
 | 2023-09-18 |  |  | AMD | |
-| 2023-10-02 |  |  | ByteDance | |
+| 2023-10-02 |  |  | IBM | |
 
 Backup: TBD
 
