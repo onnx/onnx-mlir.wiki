@@ -15,20 +15,21 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 ## April 25th 2023 (Asia friendly time: 8-9pm EST)
 ## April 18th 2023 (Europe friendly time: 11am-noon EST)
 ## April 11th 2023 (Asia friendly time: 8-9pm EST)
-* Trade LLVM schedule dates if needed
-## April 4th 2023 (Asia friendly time: 8-9pm EST)
 * IBM (Charles topics to be presented by Alex): 
     * Proposed [LLVM schedule](https://github.com/onnx/onnx-mlir/wiki/LLVM-Update-Schedule) through mid October
     * ETA on next ONNX release (1.14)?
         * https://onnx.ai/onnx/operators/ shows OpSet 19 even though 1.14 hasn't released yet. Is that normal or does it mean they are near release?
 
-***
 
 ***
 
 # Past meeting (Notes)
 
 ***
+
+## April 4th 2023: SIG Compiler
+
+Notes found [there](https://github.com/onnx/sigs/blob/main/compilers/meetings/sig-compiler-2023-04-04.md).
 
 ## March 28 2023 
 
