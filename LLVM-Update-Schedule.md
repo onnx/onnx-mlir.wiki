@@ -20,7 +20,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 Proposed (Companies to fill in reps if we agree on cadence)
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
-| 2023-05-29 | TBD | Grog | | |
+| 2023-05-29 |  |  | Grog | |
 | 2023-06-12 |  |  | Nvidia | |
 | 2023-06-26 |  |  | MS | |
 | 2023-07-10 |  |  | IBM | |
@@ -30,7 +30,6 @@ Proposed (Companies to fill in reps if we agree on cadence)
 | 2023-09-04 |  |  | IBM | |
 | 2023-09-18 |  |  | AMD | |
 | 2023-10-02 |  |  | ByteDance | |
-| 2023-10-16 | TBD | Grog | | |
 
 Backup: TBD
 
