@@ -15,7 +15,11 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 ## April 25th 2023 (Asia friendly time: 8-9pm EST)
 ## April 18th 2023 (Europe friendly time: 11am-noon EST)
 ## April 11th 2023 (Asia friendly time: 8-9pm EST)
+* Trade LLVM schedule dates if needed
 ## April 4th 2023 (Asia friendly time: 8-9pm EST)
+* Proposed LLVM schedule through mid October
+* ETA on next ONNX release (1.14)?
+    * https://onnx.ai/onnx/operators/ shows OpSet 19 even though 1.14 hasn't released yet. Is that normal or does it mean they are near release?
 
 ***
 
