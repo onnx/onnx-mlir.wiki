@@ -18,7 +18,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 
 
 Tentative Proposed based on history:
-  * [Nvidia, MS, AMD, IBM, Grog, ByteDance, MS, AMD, IBM, Grog] then repeat
+  * [Nvidia, MS, AMD, IBM, Groq, ByteDance, MS, AMD, IBM, Groq] then repeat
   * Companies to fill in reps if we agree on cadence.
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
