@@ -12,20 +12,43 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 # Future meeting (Agenda)
 
-## April 25th 2023 (Asia friendly time: 8-9pm EST)
-## April 18th 2023 (Europe friendly time: 11am-noon EST)
-## April 11th 2023 (Asia friendly time: 8-9pm EST)
-* IBM (Charles topics to be presented by Alex): 
-    * Proposed [LLVM schedule](https://github.com/onnx/onnx-mlir/wiki/LLVM-Update-Schedule) through mid October
-    * ETA on next ONNX release (1.14)?
-        * https://onnx.ai/onnx/operators/ shows OpSet 19 even though 1.14 hasn't released yet. Is that normal or does it mean they are near release?
+## May 30th 2023 (Asia friendly time: 8-9pm EST)
 
+## May 23th 2023 (Asia friendly time: 8-9pm EST)
+
+## May 16th 2023 (Europe friendly time: 11am-noon EST)
+
+## May 9th 2023 (Asia friendly time: 8-9pm EST)
+
+## May 2nd 2023 (Asia friendly time: 8-9pm EST): Joint ONNX Compiler SIG and onnx-mlir meeting
 
 ***
 
 # Past meeting (Notes)
 
 ***
+
+## April 25th 2023
+
+**Present:** Alexandre, Haruki, Megan, Michael, Kiyo, Philip, Ram, Soren, Tong, Tung, Yasushi 
+
+**Discussion:**
+* Tung presented on the `RunONNXModel.py` and `RunONNXModelZoo.py` scripts, demonstrating how to run, verify using ORT or with results of different set of options.
+* Alex: mentioned that another script `build-run-onnx-lib.sh` is also useful when using GDB as the model is linked in a single test program all in C++.
+* Tung: has a prototype for using opaque pointers as required by LLVM
+* Philip: will work on the last opset 18 op this week. Suggest that the shape inference does not assert on ops it does not know. One approach is to run shape inference with a mode (return success on unknown ops / error). Another approach is to always return success, and have a different pass that check for ops that we don't know.
+* Soren: has a PR 2185 for constant propagation that recommend a new onnx call/return for better shape inference handling. Michael may have reservations, will check the issue.
+* Megan: completed the LLVM merge, thanked help from Tung and someone from ByteDance.
+* Tong: continue with work on element wise kernel merge.
+* Yasushi: has a PR 2164 and request feedback
+* Haruki: looked at Roberta performance and has a related PR.
+## April 18th 2023 
+
+## April 11th 2023 
+* IBM (Charles topics to be presented by Alex): 
+    * Proposed [LLVM schedule](https://github.com/onnx/onnx-mlir/wiki/LLVM-Update-Schedule) through mid October
+    * ETA on next ONNX release (1.14)?
+        * https://onnx.ai/onnx/operators/ shows OpSet 19 even though 1.14 hasn't released yet. Is that normal or does it mean they are near release?
 
 ## April 4th 2023: SIG Compiler
 
