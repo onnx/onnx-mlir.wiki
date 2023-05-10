@@ -18,15 +18,28 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## May 16th 2023 (Europe friendly time: 11am-noon EST)
 
-## May 9th 2023 (Asia friendly time: 8-9pm EST)
-
-## May 2nd 2023 (Asia friendly time: 8-9pm EST): Joint ONNX Compiler SIG and onnx-mlir meeting
 
 ***
 
 # Past meeting (Notes)
 
 ***
+
+## May 9th 2023 
+
+**Present:** Alexandre, Haruki, Megan, Philip, Ram, Soren, Tong, Tung, Yasushi 
+
+**Discussion:**
+*Alex: update on SIMD code generation (all elementary in Roberta)
+*Soren/Philip: discussion on handling functions whose implementation are dependent on (compile time) attributes. Soren to look into context sensitive functions which should generate the operations without branches.
+*Philip: inlining currently use options on command line, will look into torch's backend contract as an approach to emulate.
+*Tong: investigate GPT-2 from PyTorch error (linked with constant). Then discuss `CustomOp` shape inference, what functionality is offered. Discussion follows on what the goals are, how to deploy it. Would it need a separate pass to put the annotations, or the user provide them when generating the onnx graph...
+* Philip: aims to do the upgrade to opset 19 in 2 weeks, requested help from Gong to handle the new CMAKE changes for how test are used in the new release. Preference to use python, or get help.
+* Tung: added a recent option to count the number of parameters in a model.
+
+## May 2nd 2023
+
+(see video)
 
 ## April 25th 2023
 
