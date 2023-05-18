@@ -14,8 +14,8 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
 | 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1)| IBM | done |
-| 2023-05-01 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | |
-| 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | |
+| 2023-05-01 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
+| 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | done |
 
 
 Tentative Proposed based on history:
