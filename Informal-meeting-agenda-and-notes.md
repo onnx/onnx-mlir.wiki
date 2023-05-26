@@ -14,9 +14,6 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## May 30th 2023 (Asia friendly time: 8-9pm EST)
 
-## May 23th 2023 (Asia friendly time: 8-9pm EST)
-
-## May 16th 2023 (Europe friendly time: 11am-noon EST)
 
 
 ***
@@ -25,17 +22,28 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ***
 
+## May 23th 2023
+
+**Present:** Alexandre, Haruki, Megan, Philip, , Soren, Tong, Tung, Yasushi 
+
+## May 16th 2023 
+
 ## May 9th 2023 
 
-**Present:** Alexandre, Haruki, Megan, Philip, Ram, Soren, Tong, Tung, Yasushi 
+**Present:** Alexandre, Haruki, Lixi, Megan, Michael, Philip, Ram, Soren, Tung, Yasushi 
 
 **Discussion:**
-*Alex: update on SIMD code generation (all elementary in Roberta)
-*Soren/Philip: discussion on handling functions whose implementation are dependent on (compile time) attributes. Soren to look into context sensitive functions which should generate the operations without branches.
-*Philip: inlining currently use options on command line, will look into torch's backend contract as an approach to emulate.
-*Tong: investigate GPT-2 from PyTorch error (linked with constant). Then discuss `CustomOp` shape inference, what functionality is offered. Discussion follows on what the goals are, how to deploy it. Would it need a separate pass to put the annotations, or the user provide them when generating the onnx graph...
-* Philip: aims to do the upgrade to opset 19 in 2 weeks, requested help from Gong to handle the new CMAKE changes for how test are used in the new release. Preference to use python, or get help.
-* Tung: added a recent option to count the number of parameters in a model.
+* Philip: waiting for Gong to help with the upgrade for handling the benchmarks in the next OpSet.
+* Soren: function inlining, local model functions will be inlined, Philip to add switches to select which one to keep in the future.
+* Soren: new format for lit-tests using experimental format; Michael: format will stay for good as used to create model functions.
+* Tung: improved Dynamic analysis; added splitting matmul for large matrices for NNPA; Groq has similar functionality when lowering in their own dialects, keeping Tung's operations at the ONNX to ZHIGH is fine.
+* Tung: added TRILU operation.
+* Yasushi: measure perf for Bidaf, need to add support for strings.
+* Haruki: investigate perf of foundation models.
+* Gong: starts to work on the changes for benchmarks in the next ONNX release.
+* Lixi: worked on ONNX-MLIR setup for M1 Macs.
+* Michael: looked at torch Dynamo exporter in PyTorch 2.0; has exporter to ONNX local functions, will provide examples for us to test.
+* Michael: will look at ONNX to LinAlg, wanted to know if its ok to start from Tong's PR.
 
 ## May 2nd 2023
 
