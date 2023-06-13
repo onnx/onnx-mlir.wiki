@@ -28,12 +28,12 @@ Tentative Proposed based on history:
 | 2023-06-12 |  |  | Nvidia | Subject to change: Just a proposal example |
 | 2023-06-26 |  |  | MS | Subject to change: Just a proposal example |
 | 2023-07-10 |  |  | AMD | Subject to change: Just a proposal example |
-| 2023-07-24 |  |  | IBM | Subject to change: Just a proposal example |
+| 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2023-08-07 |  |  | Groq | Subject to change: Just a proposal example |
 | 2023-08-21 |  |  | ByteDance | Subject to change: Just a proposal example |
 | 2023-09-04 |  |  | MS | Subject to change: Just a proposal example |
 | 2023-09-18 |  |  | AMD | Subject to change: Just a proposal example |
-| 2023-10-02 |  |  | IBM | Subject to change: Just a proposal example |
+| 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
 
 Backup: TBD
 
