@@ -13,7 +13,7 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-03-06 | Ashay Rane | [ashay](https://github.com/ashay) | MS | done |
 | 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
-| 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1)| IBM | done |
+| 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2023-05-01 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | done |
 
@@ -24,16 +24,26 @@ Tentative Proposed based on history:
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
-| 2023-05-29 |  |  | Groq | Subject to change: Just a proposal example |
-| 2023-06-12 |  |  | Nvidia | Subject to change: Just a proposal example |
-| 2023-06-26 |  |  | MS | Subject to change: Just a proposal example |
-| 2023-07-10 |  |  | AMD | Subject to change: Just a proposal example |
+| 2023-05-29 |  |  | Groq | |
+| 2023-06-12 |  |  | Nvidia | |
+| 2023-06-26 |  |  | MS | |
+| 2023-07-10 |  |  | AMD | |
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
-| 2023-08-07 |  |  | Groq | Subject to change: Just a proposal example |
-| 2023-08-21 |  |  | ByteDance | Subject to change: Just a proposal example |
-| 2023-09-04 |  |  | MS | Subject to change: Just a proposal example |
-| 2023-09-18 |  |  | AMD | Subject to change: Just a proposal example |
+| 2023-08-07 |  |  | Groq | |
+| 2023-08-21 |  |  | ByteDance | |
+| 2023-09-04 |  |  | MS | |
+| 2023-09-18 |  |  | AMD | |
 | 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
+| 2023-10-16 |  |  | Groq | |
+| 2023-10-30 |  |  | Nvidia | |
+| 2023-11-13 |  |  | MS | |
+| 2023-11-27 |  |  | AMD | |
+| 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
+| 2023-12-25 |  |  | Groq | |
+| 2023-01-08 |  |  | ByteDance | |
+| 2023-01-22 |  |  | MS | |
+| 2023-02-05 |  |  | AMD | |
+| 2023-02-19 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 
 Backup: TBD
 
