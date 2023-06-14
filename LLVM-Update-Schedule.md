@@ -16,6 +16,7 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2023-05-01 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | done |
+| 2023-05-29 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
 
 
 Tentative Proposed based on history:
@@ -24,10 +25,9 @@ Tentative Proposed based on history:
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
-| 2023-05-29 |  |  | Groq | |
 | 2023-06-12 |  |  | Nvidia | |
 | 2023-06-26 |  |  | MS | |
-| 2023-07-10 |  |  | AMD | |
+| 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2023-08-07 |  |  | Groq | |
 | 2023-08-21 |  |  | ByteDance | |
