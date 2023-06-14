@@ -26,7 +26,7 @@ Tentative Proposed based on history:
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
 | 2023-06-12 |  |  | Nvidia | |
-| 2023-06-26 |  |  | MS | |
+| 2023-06-26 | Ashay Rane | [ashay](https://github.com/ashay) | MS | |
 | 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2023-08-07 |  |  | Groq | |
