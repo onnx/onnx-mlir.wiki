@@ -11,10 +11,14 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 ***
 
 # Future meeting (Agenda)
+## July 25th 2023 (Asia friendly time: 8-9pm EST)
+## July 18 2023 (Europe friendly time: 11am-noon EST)
+## July 11th 2023 (Asia friendly time: 8-9pm EST)
+## July 4th 2023 (canceled, holiday in US)
 
-## May 30th 2023 (Asia friendly time: 8-9pm EST)
+## June 27 2023 (Asia friendly time: 8-9pm EST)
 
-
+## June 20 2023 (Europe friendly time: 11am-noon EST)
 
 ***
 
@@ -22,9 +26,26 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ***
 
+## June 13 2023
+
+**Present:** Alexandre, Haruki, Kiyo, Lixi, Philip, Soren, Tong, Tung, Yasushi 
+
+**Discussion:**
+* Alexandre: have to restart the rotation for LLVM updates; Soren suggested that folks & Companies that have done it take the responsibility do do it or find suitable replacements. No objections. Alex to contact folks to restart work. Philip completed the current cycle (thanks).
+* Tong: present PR for Custom Op, how shape inference is computed, how function calls are generated. Generally well received, technically sound. Minor suggestion to use `dtype` for one attribute (Soren), question on how to deal with operations that take shape info from attribute (Tung, no solution at the present for this). Soren/Alex asked for a motivation example, to better understand the context in which it will be used.
+* Tung: report experience on big models, with issues for large constants that boost binary size to more than 4GB. Idea to save constant in file, suggestion to use memory mapped interface for constants.
+* Soren: deal with some similar issues with element attributes, want to save in files; potential to use a similar mechanism.
+* Tung: also need to make the constant loading thread-safe; Tong propose looking at the shared-pointer interface in C++ (Question: we also support C interface, thin layer possible).
+* Lixi: report progress on testing OpenMP in mlir and use it within onnx-mlir.
+* Philip: thanks to Gong for updating the testing support, will now be able to make progress on 1.19 ONNX ops release.
+
+## June 6th 2023 
+
+## May 30th 2023
+
 ## May 23th 2023
 
-**Present:** Alexandre, Haruki, Megan, Philip, , Soren, Tong, Tung, Yasushi 
+**Present:** Alexandre, Haruki, Megan, Philip, Soren, Tong, Tung, Yasushi 
 
 ## May 16th 2023 
 
