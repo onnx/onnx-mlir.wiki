@@ -18,14 +18,24 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 
 ## June 27 2023 (Asia friendly time: 8-9pm EST)
 
-## June 20 2023 (Europe friendly time: 11am-noon EST)
-
 ***
 
 # Past meeting (Notes)
 
 ***
 
+## June 20 2023
+
+**Present:** Alexandre, Liam, Lixi, Megan, Philip, Soren, Tong
+
+**Discussion:**
+* Liam: Continued effort to update TOSA effort, some work on minimal padding for Conv/Pooling ops. Alex: please let us know if current shape inference support is lacking.
+* Lixi: work on OpenMP, nearly ready for a 1-level demo.
+* Philip: PR needs to be rebased to add upgrades for OpSet 19
+* Megan: debug a model, add verification for type/shapes for matmul. 
+* Tong: custom op PR, will remove some options not yet used, added justification for usage
+* Soren: draft for cast op upgrades, tried to add support for smaller floats, will ask Gong if need help disabling some tests for machines that don't support shorter floats (e.g. s390)
+* Alex: IsInf cannot easily be simonized due to type size reduction (float -> bit), which is not really supported on most SIMD machines. Will revisit if important for perf. Will work with Philip to come up with a presentation for ONNX meeting; Philip to attend in person, Alex to verify that his registration went through.
 ## June 13 2023
 
 **Present:** Alexandre, Haruki, Kiyo, Lixi, Philip, Soren, Tong, Tung, Yasushi 
