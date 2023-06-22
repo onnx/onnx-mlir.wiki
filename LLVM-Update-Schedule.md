@@ -51,3 +51,8 @@ Backup: TBD
 
 - The first build on Windows/Jenkins of an LLVM update can sometimes time out or run out of space. This is because LLVM needs to be rebuilt instead of using the caches. If you are doing an update and the first build fails because of these reasons, feel free to restart the build - this should use the cache and succeeed. If it continues to fail, you should investigate.
 - Our Jenkins CIs also cache LLVM compiled versions.  When you are working with new ones, the servers may run out of space. If you suspect this, feel free to contact [@gongsu832](https://github.com/gongsu832) or [@AlexandreEichenberger](https://github.com/AlexandreEichenberger) and we will clean up space on these servers.
+- It can be helpful to first look over the list of changes in upstream MLIR before starting the upgrade. You can do that with the following command from inside the `llvm-project` directory. It will give you the list of commits that will be added starting from oldest to newest and include only commits that modified MLIR files (as opposed to other projects in LLVM):
+
+```shell
+git log ^[current commit hash] [target commit hash] --reverse -- mlir/ > upgrade.log
+```
