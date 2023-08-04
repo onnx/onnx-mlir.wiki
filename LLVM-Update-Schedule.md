@@ -27,8 +27,8 @@ Tentative Proposed based on history:
 | --- | --- | --- | --- | --- |
 | 2023-06-12 | Christopher Bate | christopherbate | Nvidia | done |
 | 2023-06-26 | Ashay Rane | [ashay](https://github.com/ashay) | MS | done |
-| 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
-| 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
+| 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
+| 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2023-08-07 |  |  | Groq | |
 | 2023-08-21 |  |  | ByteDance | |
 | 2023-09-04 |  |  | MS | |
