@@ -31,17 +31,17 @@ Tentative Proposed based on history:
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2023-08-07 |  |  | Groq | |
 | 2023-08-21 |  |  | ByteDance | |
-| 2023-09-04 |  |  | MS | |
+| 2023-09-04 | Jacky Chen | [jcwchen](https://github.com/jcwchen) | MS | |
 | 2023-09-18 |  |  | AMD | |
 | 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
 | 2023-10-16 |  |  | Groq | |
 | 2023-10-30 |  |  | Nvidia | |
-| 2023-11-13 |  |  | MS | |
+| 2023-11-13 | Jacky Chen | [jcwchen](https://github.com/jcwchen)   | MS | |
 | 2023-11-27 |  |  | AMD | |
 | 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
 | 2023-12-25 |  |  | Groq | |
 | 2023-01-08 |  |  | ByteDance | |
-| 2023-01-22 |  |  | MS | |
+| 2023-01-22 |  Jacky Chen | [jcwchen](https://github.com/jcwchen)   | MS | |
 | 2023-02-05 |  |  | AMD | |
 | 2023-02-19 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 
