@@ -8,9 +8,9 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
 | 2023-01-23 | Christopher Bate | [christopherbate](https://github.com/christopherbate) | Nvidia | done |
-| 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | MS | done |
+| 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | Microsoft | done |
 | 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
-| 2023-03-06 | Ashay Rane | [ashay](https://github.com/ashay) | MS | done |
+| 2023-03-06 | Ashay Rane | [ashay](https://github.com/ashay) | Microsoft | done |
 | 2023-03-20 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-04-03 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
 | 2023-04-17 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
@@ -20,28 +20,28 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 
 
 Tentative Proposed based on history:
-  * [Nvidia, MS, AMD, IBM, Groq, ByteDance, MS, AMD, IBM, Groq] then repeat
+  * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
   * Companies to fill in reps if we agree on cadence.
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
 | 2023-06-12 | Christopher Bate | christopherbate | Nvidia | done |
-| 2023-06-26 | Ashay Rane | [ashay](https://github.com/ashay) | MS | done |
+| 2023-06-26 | Ashay Rane | [ashay](https://github.com/ashay) | Microsoft | done |
 | 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2023-08-07 |  |  | Groq | |
 | 2023-08-21 |  |  | ByteDance | |
-| 2023-09-04 | Jacky Chen | [jcwchen](https://github.com/jcwchen) | MS | |
+| 2023-09-04 | Jacky Chen | [jcwchen](https://github.com/jcwchen) | Microsoft | |
 | 2023-09-18 |  |  | AMD | |
 | 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
 | 2023-10-16 |  |  | Groq | |
 | 2023-10-30 |  |  | Nvidia | |
-| 2023-11-13 | Jacky Chen | [jcwchen](https://github.com/jcwchen)   | MS | |
+| 2023-11-13 | Jacky Chen | [jcwchen](https://github.com/jcwchen)   | Microsoft | |
 | 2023-11-27 |  |  | AMD | |
 | 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
 | 2023-12-25 |  |  | Groq | |
 | 2023-01-08 |  |  | ByteDance | |
-| 2023-01-22 |  Jacky Chen | [jcwchen](https://github.com/jcwchen)   | MS | |
+| 2023-01-22 |  Jacky Chen | [jcwchen](https://github.com/jcwchen)   | Microsoft | |
 | 2023-02-05 |  |  | AMD | |
 | 2023-02-19 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 
