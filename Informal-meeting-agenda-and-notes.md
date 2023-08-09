@@ -14,15 +14,22 @@ Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-m
 ## July 25th 2023 (Asia friendly time: 8-9pm EST)
 ## July 18 2023 (Europe friendly time: 11am-noon EST)
 ## July 11th 2023 (Asia friendly time: 8-9pm EST)
-## July 4th 2023 (canceled, holiday in US)
+## August 8th 2023 (Asia friendly time: 8-9pm EST)
 
-## June 27 2023 (Asia friendly time: 8-9pm EST)
+## August 1st 2023 (Asia friendly time: 8-9pm EST)
 
 ***
 
 # Past meeting (Notes)
 
 ***
+
+## July 25th 2023 (Asia friendly time: 8-9pm EST)
+## July 18 2023 (Europe friendly time: 11am-noon EST)
+## July 11th 2023 (Asia friendly time: 8-9pm EST)
+## July 4th 2023 (canceled, holiday in US)
+
+## June 27 2023 (Asia friendly time: 8-9pm EST)
 
 ## June 20 2023
 
