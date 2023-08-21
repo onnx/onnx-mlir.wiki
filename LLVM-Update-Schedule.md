@@ -30,7 +30,7 @@ Tentative Proposed based on history:
 | 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2023-08-07 |  |  | Groq | |
-| 2023-08-21 |  |  | ByteDance | |
+| 2023-08-21 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | |
 | 2023-09-04 | Jacky Chen | [jcwchen](https://github.com/jcwchen) | Microsoft | |
 | 2023-09-18 |  |  | AMD | |
 | 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
