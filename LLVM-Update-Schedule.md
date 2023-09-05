@@ -17,14 +17,6 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-05-01 | Dominik Montada | [gargaroff](https://github.com/gargaroff) | AMD | done |
 | 2023-05-15 | Chen Chongsong | [chenchongsong](https://github.com/chenchongsong) | ByteDance | done |
 | 2023-05-29 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
-
-
-Tentative Proposed based on history:
-  * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
-  * Companies to fill in reps if we agree on cadence.
-
-| 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
-| --- | --- | --- | --- | --- |
 | 2023-06-12 | Christopher Bate | christopherbate | Nvidia | done |
 | 2023-06-26 | Ashay Rane | [ashay](https://github.com/ashay) | Microsoft | done |
 | 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
@@ -45,7 +37,9 @@ Tentative Proposed based on history:
 | 2023-02-05 |  |  | AMD | |
 | 2023-02-19 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 
-Backup: TBD
+Rotation based on history:
+  * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
+
 
 # Tips & Tricks #
 
