@@ -50,3 +50,7 @@ Rotation based on history:
 ```shell
 git log ^[current commit hash] [target commit hash] --reverse -- mlir/ > upgrade.log
 ```
+
+- Sometimes you want to look for changes of a specific string when a function definition changes for example. Using the GitHub search is often not successful. You can search for commits that changed that string with: `git log -G <regex>`. A good trick is than to copy the commit id and search for that on GitHub. This search will normally find the commit/PR and has nice highlighting of all the changes.
+
+
