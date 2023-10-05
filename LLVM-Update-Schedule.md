@@ -24,7 +24,7 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-08-07 |  |  | Groq | |
 | 2023-08-21 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | |
 | 2023-09-04 | Jacky Chen | [jcwchen](https://github.com/jcwchen) | Microsoft | |
-| 2023-09-18 |  |  | AMD | |
+| 2023-09-18 | Ferdinand Lemaire & Maximilian Bartel |  [flemairen6](https://github.com/flemairen6) & [maxbartel](https://github.com/maxbartel) | AMD | done |
 | 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
 | 2023-10-16 |  |  | Groq | |
 | 2023-10-30 |  |  | Nvidia | |
