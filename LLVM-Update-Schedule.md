@@ -28,12 +28,12 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-10-02 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
 | 2023-10-16 | Philip Lassen | [philass](https://github.com/philass) | Groq | |
 | 2023-10-30 |  |  | Nvidia | |
-| 2023-11-13 | Jacky Chen | [jcwchen](https://github.com/jcwchen)   | Microsoft | |
+| 2023-11-13 |  |  | Microsoft | |
 | 2023-11-27 |  |  | AMD | |
 | 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
 | 2023-12-25 |  |  | Groq | |
 | 2024-01-08 |  |  | ByteDance | |
-| 2024-01-22 |  Jacky Chen | [jcwchen](https://github.com/jcwchen)   | Microsoft | |
+| 2024-01-22 |  |  | Microsoft | |
 | 2024-02-05 |  |  | AMD | |
 | 2024-02-19 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 
