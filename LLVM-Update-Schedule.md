@@ -30,7 +30,7 @@ Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 | 2023-10-30 | Christopher Bate | [christopherbate](https://github.com/christopherbate) | Nvidia | |
 | 2023-11-13 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2023-11-27 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
-| 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
+| 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2023-12-25 |  |  | Groq | |
 | 2024-01-08 |  |  | ByteDance | |
 | 2024-01-22 |  |  | Microsoft | |
