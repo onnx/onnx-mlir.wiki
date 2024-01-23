@@ -1,9 +1,8 @@
 # Update Process #
 
 Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/main/docs/UpdatingLLVMCommit.md).
-Tracking issue [#1971](https://github.com/onnx/onnx-mlir/issues/1971).
 
-# Schedule for LLVM updates #
+# Schedule for LLVM and StableHLO updates #
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
