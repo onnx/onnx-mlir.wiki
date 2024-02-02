@@ -31,10 +31,16 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-11-27 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2023-12-25 |  |  | Groq | |
-| 2024-01-08 |  |  | ByteDance | |
-| 2024-01-22 |  |  | Microsoft | |
-| 2024-02-05 |  |  | AMD | |
+| 2024-02-05 |  |  | | |
 | 2024-02-19 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
+| 2024-03-04 |  |  | | |
+| 2024-03-18 |  |  | | |
+| 2024-04-01 |  |  | | |
+| 2024-04-15 |  |  | | |
+| 2024-04-29 |  |  | | |
+| 2024-05-13 |  |  | | |
+| 2024-05-27 |  |  | | |
+
 
 Rotation based on history:
   * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
