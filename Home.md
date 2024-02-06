@@ -6,9 +6,9 @@ If you want to become more involved and chat with some of the people working on 
 
 Our weekly informal meetings are held on zoom each Tuesday at the times below. Note that each meeting time has a different zoom link.
 
-* 8-9pm EST, on all other Tuesdays (Asia friendly): [zoom link](https://zoom.us/j/99010966965).
-* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly): [zoom link](https://zoom.us/j/99147641570)
-* Up-to-date online calendar: [LFAI ONNX Compiler SIG](https://lists.lfaidata.foundation/g/onnx-sig-compilers/calendar); ics web calendar: https://lists.lfaidata.foundation/g/onnx-sig-compilers/ics/12095356/403292241/feed.ics
+* 8-9pm EST, on all other Tuesdays (Asia friendly).
+* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly).
+* Up-to-date online calendar: there are still some technical issues, at this time this general link has all of the meetings, including the SIG-Compilers / onnx-mlir meeting [general calendar](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481196).
 
 The agenda, notes, and recording for these meetings are available [here](https://github.com/onnx/onnx-mlir/wiki/Informal-meeting-agenda-and-notes). You can also contact [alexe@us.ibm.com](mailto:alexe@us.ibm.com) to request a 15+ minute time slot on the agenda to discuss a topic of interest.
 
