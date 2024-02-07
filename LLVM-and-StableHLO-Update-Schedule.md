@@ -33,7 +33,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-12-25 |  |  | Groq | |
 | 2024-02-05 |  |  | | |
 | 2024-02-19 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
-| 2024-03-04 |  |  | | |
+| 2024-03-04 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
 | 2024-03-18 |  |  | | |
 | 2024-04-01 |  |  | | |
 | 2024-04-15 |  |  | | |
