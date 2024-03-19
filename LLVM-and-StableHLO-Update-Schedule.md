@@ -30,13 +30,13 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-11-13 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2023-11-27 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
-| 2023-12-25 |  |  | Groq | |
+| 2023-12-25 |  |  | | |
 | 2024-02-05 |  |  | | |
-| 2024-02-19 | Weon Yuan | [weonyuan](https://github.com/weonyuan) | IBM | |
-| 2024-03-04 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
-| 2024-03-18 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
-| 2024-04-01 |  |  | | |
-| 2024-04-15 |  |  | | |
+| 2024-02-19 |  |  | | |
+| 2024-03-04 |  |  | | |
+| 2024-03-18 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
+| 2024-04-01 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
+| 2024-04-15 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
 | 2024-04-29 |  |  | | |
 | 2024-05-13 |  |  | | |
 | 2024-05-27 |  |  | | |
