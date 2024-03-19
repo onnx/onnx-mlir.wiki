@@ -38,7 +38,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-04-01 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
 | 2024-04-15 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
 | 2024-04-29 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | | |
-| 2024-05-13 |  |  | | |
+| 2024-05-13 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2024-05-27 |  |  | | |
 
 
