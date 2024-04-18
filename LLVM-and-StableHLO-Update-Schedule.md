@@ -21,7 +21,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-07-10 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2023-07-24 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2023-08-07 |  |  | Groq | |
-| 2023-08-21 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | |
+| 2023-08-21 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | done |
 | 2023-09-04 | Jacky Chen | [jcwchen](https://github.com/jcwchen) | Microsoft | |
 | 2023-09-18 | Ferdinand Lemaire & Maximilian Bartel |  [flemairen6](https://github.com/flemairen6) & [maxbartel](https://github.com/maxbartel) | AMD | done |
 | 2023-10-02 | | | IBM | |
@@ -39,7 +39,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-04-15 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
 | 2024-04-29 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
 | 2024-05-13 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
-| 2024-05-27 |  |  | | |
+| 2024-05-27 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | |
 | 2024-06-10 |  |  | | |
 | 2024-06-24 |  |  | | |
 | 2024-07-08 |  |  | | |
