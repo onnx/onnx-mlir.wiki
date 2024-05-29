@@ -36,7 +36,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-03-04 |  |  | | |
 | 2024-03-18 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
 | 2024-04-01 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
-| 2024-04-15 | Ferdinand Lemaire, Megan Hampton and Tong Chen | [flemairen6](https://github.com/flemairen6) | AMD | |
+| 2024-04-15 | Ferdinand Lemaire, Megan Hampton and Tong Chen | [flemairen6](https://github.com/flemairen6) | AMD & IBM | |
 | 2024-04-29 | 
 | 2024-05-13 |  |  | | |
 | 2024-05-27 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | |
