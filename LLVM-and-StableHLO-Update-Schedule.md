@@ -37,12 +37,12 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-03-18 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
 | 2024-04-01 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2024-04-15 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
-| 2024-04-29 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2024-04-29 | 
 | 2024-05-13 |  |  | | |
 | 2024-05-27 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | |
 | 2024-06-10 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
-| 2024-06-24 |  |  | | |
-| 2024-07-08 |  |  | | |
+| 2024-06-24 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2024-07-08 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
 | 2024-07-22 |  |  | | |
 | 2024-08-05 |  |  | | |
 | 2024-08-19 |  |  | | |
