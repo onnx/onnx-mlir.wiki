@@ -1,35 +1,18 @@
 # Meeting info
 
-Our weekly informal meetings are held on zoom each Tuesday at the times below. Note that each meeting time has a different zoom link.
+A direct link is [here](https://zoom-lfx.platform.linuxfoundation.org/meetings/lfai-onnx).
 
-* 8-9pm EST, on all other Tuesdays (Asia friendly).
-* 11am-noon EST on the 3rd Tuesday of the month (Europe friendly).
-* Up-to-date online calendar: there are still some technical issues, at this time this general link has all of the meetings, including the SIG-Compilers / onnx-mlir meeting [general calendar](https://wiki.lfaidata.foundation/pages/viewpage.action?pageId=18481196).
+Our weekly informal meetings are held on zoom on the first Tuesday of each month at 8-9pm EST
 
-Recording are found on this [public box folder](https://ibm.ent.box.com/v/onnx-mlir-public-meeting). Agenda and notes are below.
+Recording of our old meetings are found on this [public box folder](https://ibm.ent.box.com/v/onnx-mlir-public-meeting). New meeting recording are under the LFX website.
 
-***
 
-# Future meeting (Agenda)
-## July 25th 2023 (Asia friendly time: 8-9pm EST)
-## July 18 2023 (Europe friendly time: 11am-noon EST)
-## July 11th 2023 (Asia friendly time: 8-9pm EST)
-## August 8th 2023 (Asia friendly time: 8-9pm EST)
-
-## August 1st 2023 (Asia friendly time: 8-9pm EST)
 
 ***
 
-# Past meeting (Notes)
+# Past meeting (Notes, prior to LFX recordings)
 
 ***
-
-## July 25th 2023 (Asia friendly time: 8-9pm EST)
-## July 18 2023 (Europe friendly time: 11am-noon EST)
-## July 11th 2023 (Asia friendly time: 8-9pm EST)
-## July 4th 2023 (canceled, holiday in US)
-
-## June 27 2023 (Asia friendly time: 8-9pm EST)
 
 ## June 20 2023
 
