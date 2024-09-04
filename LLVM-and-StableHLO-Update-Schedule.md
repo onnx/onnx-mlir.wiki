@@ -6,6 +6,40 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
+| 2024-02-05 |  |  | | |
+| 2024-02-19 |  |  | | |
+| 2024-03-04 |  |  | | |
+| 2024-03-18 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
+| 2024-04-01 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
+| 2024-04-15 | Ferdinand Lemaire, Megan Hampton and Tong Chen | [flemairen6](https://github.com/flemairen6) | AMD & IBM | done |
+| 2024-04-29 | 
+| 2024-05-13 |  |  | | |
+| 2024-05-27 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | done |
+| 2024-06-10 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
+| 2024-06-24 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | done |
+| 2024-07-08 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
+| 2024-07-22 | Chenhui Huang | [YellowHCH](https://github.com/YellowHCH) | ByteDance | done |
+| 2024-08-05 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
+| 2024-08-19 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2024-09-02 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
+| 2024-09-16 |  |  | | |
+| 2024-09-30 |  |  | | |
+| 2024-10-14 |  |  | | |
+| 2024-10-28 |  |  | | |
+| 2024-11-11 |  |  | | |
+| 2024-11-25 |  |  | | |
+| 2024-12-09 |  |  | | |
+| 2024-12-23 |  |  | | |
+
+Rotation based on history:
+  * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
+
+Past schedules:
+<details>
+<summary>2023 updates</summary>
+
+| 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
+| --- | --- | --- | --- | --- |
 | 2023-01-23 | Christopher Bate | [christopherbate](https://github.com/christopherbate) | Nvidia | done |
 | 2023-02-06 | Stella Stamenova | [sstamenova](https://github.com/sstamenova) | Microsoft | done |
 | 2023-02-20 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
@@ -31,26 +65,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2023-11-27 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2023-12-11 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2023-12-25 |  |  | | |
-| 2024-02-05 |  |  | | |
-| 2024-02-19 |  |  | | |
-| 2024-03-04 |  |  | | |
-| 2024-03-18 | Philip Lassen | [philass](https://github.com/philass) | Groq | done |
-| 2024-04-01 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
-| 2024-04-15 | Ferdinand Lemaire, Megan Hampton and Tong Chen | [flemairen6](https://github.com/flemairen6) | AMD & IBM | done |
-| 2024-04-29 | 
-| 2024-05-13 |  |  | | |
-| 2024-05-27 | Yan Xu | [Connor-XY](https://github.com/Connor-XY) | ByteDance | done |
-| 2024-06-10 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
-| 2024-06-24 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | done |
-| 2024-07-08 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
-| 2024-07-22 | Chenhui Huang | [YellowHCH](https://github.com/YellowHCH) | ByteDance | done |
-| 2024-08-05 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
-| 2024-08-19 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
-| 2024-09-02 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | |
-
-Rotation based on history:
-  * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
-
+</details>
 
 # Tips & Tricks #
 
