@@ -23,7 +23,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-08-19 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite |      |
 | 2024-09-02 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | done |
 | 2024-09-16 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
-| 2024-09-30 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
+| 2024-09-30 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2024-10-14 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | |
 | 2024-10-28 |  |  | | |
 | 2024-11-11 |  |  | | |
