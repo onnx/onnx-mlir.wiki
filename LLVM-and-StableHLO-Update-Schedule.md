@@ -27,7 +27,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-10-14 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2024-10-28 |  |  | | |
 | 2024-11-11 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | |
-| 2024-11-25 |  |  | | |
+| 2024-11-25 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
 | 2024-12-09 |  |  | | |
 | 2024-12-23 |  |  | | |
 
