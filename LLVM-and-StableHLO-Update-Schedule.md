@@ -26,6 +26,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2024-09-30 | Ferdinand Lemaire | [flemairen6](https://github.com/flemairen6) | AMD | done |
 | 2024-10-14 | Mike Essenmacher | [mikeessen](https://github.com/mikeessen) | IBM | done |
 | 2024-10-28 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
+| 2024-12-16 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM |  |
 | 2024-12-23 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
 
 Rotation based on history:
