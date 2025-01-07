@@ -35,6 +35,7 @@ Rotation based on history:
 Past schedules:
 <details>
 <summary>2024 updates</summary>
+
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
 | 2024-02-05 |  |  | | |
