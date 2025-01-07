@@ -59,7 +59,9 @@ Past schedules:
 | 2024-10-28 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2024-12-16 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done  |
 | 2024-12-23 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done  |
+</details>
 
+<details>
 <summary>2023 updates</summary>
 
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
