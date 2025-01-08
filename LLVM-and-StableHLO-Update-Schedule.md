@@ -7,7 +7,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2 Week period starting on (Monday) | Name | Github Username | Company | Status |
 | --- | --- | --- | --- | --- |
 | 2025-01-06 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM |  |
-| 2025-01-20 |  |  | | |
+| 2025-01-20 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
 | 2025-02-03 |  |  | | |
 | 2025-02-17 |  |  | | |
 | 2025-03-03 |  |  | | |
