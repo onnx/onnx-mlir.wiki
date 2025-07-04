@@ -9,10 +9,20 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2025-01-06 | Megan Hampton | [hamptonm1](https://github.com/hamptonm1) | IBM | done |
 | 2025-01-20 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | done |
 | 2025-02-03 | Jonas Rickert | [jorickert](https://github.com/jorickert) | AMD | |
-| 2025-02-17 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
-| 2025-03-03 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
-| 2025-03-17 |  |  | | |
-| 2025-03-31 |  |  | | |
+| 2025-02-17 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | done |
+| 2025-06-23 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | done |
+| 2025-07-07 | Jagadeesh V | [Jagadeesh V](https://github.com/jagadeeshvx)  | Multicoreware | |
+| 2025-07-21 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
+| 2025-08-01 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
+| 2025-08-18 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
+| 2025-09-02 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2025-09-15 | Jagadeesh V | [Jagadeesh V](https://github.com/jagadeeshvx)  | Multicoreware | |
+| 2025-10-01 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
+| 2025-10-14 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
+| 2025-11-03 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
+| 2025-11-17 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2025-12-01 | Jagadeesh V | [Jagadeesh V](https://github.com/jagadeeshvx)  | Multicoreware | |
+| 2025-12-15 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
 
 Rotation based on history:
   * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
