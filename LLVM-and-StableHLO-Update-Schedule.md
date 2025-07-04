@@ -25,7 +25,7 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2025-12-15 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
 
 Rotation based on history:
-  * [Nvidia, Microsoft, AMD, IBM, Groq, ByteDance, Microsoft, AMD, IBM, Groq] then repeat
+  * [IBM, IBM, Tsavorite, Multicoreware, AMD] then repeat
 
 Past schedules:
 <details>
