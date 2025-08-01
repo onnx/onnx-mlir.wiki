@@ -15,12 +15,12 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2025-07-21 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
 | 2025-08-01 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
 | 2025-08-18 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
-| 2025-09-02 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2025-09-02 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | | |
 | 2025-09-15 | Jagadeesh V | [Jagadeesh V](https://github.com/jagadeeshvx)  | Multicoreware | |
 | 2025-10-01 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
 | 2025-10-14 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
 | 2025-11-03 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
-| 2025-11-17 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | Tsavorite | |
+| 2025-11-17 | Boyana Norris | [brnorris03](https://github.com/brnorris03) | | |
 | 2025-12-01 | Jagadeesh V | [Jagadeesh V](https://github.com/jagadeeshvx)  | Multicoreware | |
 | 2025-12-15 |  Jonas Rickert| [jorickert](https://github.com/jorickert) | AMD | |
 
