@@ -22,6 +22,15 @@ Update instructions can be found [here](https://github.com/onnx/onnx-mlir/blob/m
 | 2025-12-01 | Jagadeesh V | [Jagadeesh V](https://github.com/jagadeeshvx)  | Multicoreware | |
 | 2025-12-15 | Sunny Anand | [Sunny-Anand](https://github.com/Sunny-Anand) | IBM | |
 | 2025-12-28 | Christopher Munoz | [christopherlmunoz](https://github.com/christopherlmunoz) | IBM | |
+|           |          |  |
+| 2026-03-16|          |  |
+| 2026-03-30|          |  |
+| 2026-04-13|          |  |
+| 2026-04-27|          |  |
+| 2026-05-11|          |  |
+| 2026-05-25|          |  |
+| 2026-06-08|          |  |
+| 2026-06-22|          |  |
 
 Rotation based on history:
   * [IBM, IBM, Tsavorite, Multicoreware, AMD] then repeat
